@@ -1,0 +1,11 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_4\S5_Street_Racing\CCR-040_Nitrous_Bottle_Rack\m00_nitrousrack.model</Model>
+  <Material>
+    <Name>NitrousRack</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_4\S5_Street_Racing\CCR-040_Nitrous_Bottle_Rack\t00_nitrousrack.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

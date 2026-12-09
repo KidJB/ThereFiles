@@ -1,0 +1,55 @@
+{
+ "key": "jukebox",
+ "place": "floor",
+ "collision": 24,
+ "min": [
+  -0.47,
+  -0.358,
+  0.0
+ ],
+ "max": [
+  0.47,
+  0.32,
+  1.67
+ ],
+ "size": [
+  0.94,
+  0.68,
+  1.67
+ ],
+ "pixels": 81920,
+ "tris": [
+  421,
+  226,
+  128
+ ],
+ "verts": [
+  509,
+  302,
+  184
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 12,
+ "materials": [
+  {
+   "name": "Jukebox",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "JukeboxGlow",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 19.0,
+ "ok": true
+}

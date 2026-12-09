@@ -1,0 +1,48 @@
+{
+ "key": "lollipop",
+ "place": "floor",
+ "collision": 24,
+ "min": [
+  -0.624,
+  -0.14,
+  0.0
+ ],
+ "max": [
+  0.624,
+  0.14,
+  1.774
+ ],
+ "size": [
+  1.25,
+  0.28,
+  1.77
+ ],
+ "pixels": 65536,
+ "tris": [
+  336,
+  212,
+  82
+ ],
+ "verts": [
+  408,
+  268,
+  116
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 12,
+ "materials": [
+  {
+   "name": "Lollipop",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 15.3,
+ "ok": true
+}

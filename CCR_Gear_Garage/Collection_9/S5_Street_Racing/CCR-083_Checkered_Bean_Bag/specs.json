@@ -1,0 +1,48 @@
+{
+ "key": "beanbag",
+ "place": "floor",
+ "collision": 24,
+ "min": [
+  -0.484,
+  -0.535,
+  0.0
+ ],
+ "max": [
+  0.484,
+  0.535,
+  0.804
+ ],
+ "size": [
+  0.97,
+  1.07,
+  0.8
+ ],
+ "pixels": 65536,
+ "tris": [
+  384,
+  186,
+  80
+ ],
+ "verts": [
+  285,
+  162,
+  76
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 12,
+ "materials": [
+  {
+   "name": "BeanBag",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 11.3,
+ "ok": true
+}

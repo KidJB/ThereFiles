@@ -1,0 +1,48 @@
+{
+ "key": "carlift",
+ "place": "floor",
+ "collision": 36,
+ "min": [
+  -1.77,
+  -0.875,
+  0.0
+ ],
+ "max": [
+  1.72,
+  0.875,
+  2.88
+ ],
+ "size": [
+  3.49,
+  1.75,
+  2.88
+ ],
+ "pixels": 65536,
+ "tris": [
+  422,
+  310,
+  184
+ ],
+ "verts": [
+  680,
+  480,
+  336
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 18,
+ "materials": [
+  {
+   "name": "CarLift",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 27.7,
+ "ok": true
+}

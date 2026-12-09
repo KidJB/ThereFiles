@@ -1,0 +1,19 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_7\S1_Garage_Essentials\CCR-065_Mechanic_Workbench\m00_workbench.model</Model>
+  <Material>
+    <Name>Workbench</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_7\S1_Garage_Essentials\CCR-065_Mechanic_Workbench\t00_workbench.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>WorkbenchLED</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_7\S1_Garage_Essentials\CCR-065_Mechanic_Workbench\t01_workbench.png</colormap>
+    <lit>0</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

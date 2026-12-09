@@ -1,0 +1,55 @@
+{
+ "key": "workbench",
+ "place": "floor",
+ "collision": 36,
+ "min": [
+  -0.802,
+  -0.494,
+  0.0
+ ],
+ "max": [
+  0.802,
+  0.33,
+  1.72
+ ],
+ "size": [
+  1.6,
+  0.82,
+  1.72
+ ],
+ "pixels": 65792,
+ "tris": [
+  558,
+  298,
+  190
+ ],
+ "verts": [
+  961,
+  516,
+  366
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 18,
+ "materials": [
+  {
+   "name": "Workbench",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "WorkbenchLED",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 33.8,
+ "ok": true
+}

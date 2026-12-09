@@ -1,0 +1,48 @@
+{
+ "key": "lockers",
+ "place": "floor",
+ "collision": 24,
+ "min": [
+  -0.77,
+  -0.74,
+  0.0
+ ],
+ "max": [
+  0.77,
+  0.235,
+  2.149
+ ],
+ "size": [
+  1.54,
+  0.98,
+  2.15
+ ],
+ "pixels": 65536,
+ "tris": [
+  256,
+  176,
+  94
+ ],
+ "verts": [
+  444,
+  318,
+  184
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 12,
+ "materials": [
+  {
+   "name": "Lockers",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 17.3,
+ "ok": true
+}

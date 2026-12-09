@@ -1,0 +1,48 @@
+{
+ "key": "partscart",
+ "place": "floor",
+ "collision": 12,
+ "min": [
+  -0.43,
+  -0.27,
+  0.0
+ ],
+ "max": [
+  0.515,
+  0.27,
+  1.0
+ ],
+ "size": [
+  0.94,
+  0.54,
+  1.0
+ ],
+ "pixels": 65536,
+ "tris": [
+  550,
+  358,
+  216
+ ],
+ "verts": [
+  935,
+  646,
+  400
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 6,
+ "materials": [
+  {
+   "name": "PartsCart",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 35.9,
+ "ok": true
+}

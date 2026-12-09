@@ -1,0 +1,19 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_9\S2_Professional_Racer\CCR-088_Race_Team_Hauler_Model\m00_hauler.model</Model>
+  <Material>
+    <Name>Hauler</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_9\S2_Professional_Racer\CCR-088_Race_Team_Hauler_Model\t00_hauler.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>HaulerLights</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_9\S2_Professional_Racer\CCR-088_Race_Team_Hauler_Model\t01_hauler.png</colormap>
+    <lit>0</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

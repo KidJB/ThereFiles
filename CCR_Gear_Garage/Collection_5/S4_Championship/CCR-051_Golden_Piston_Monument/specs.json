@@ -1,0 +1,55 @@
+{
+ "key": "goldpiston",
+ "place": "floor",
+ "collision": 24,
+ "min": [
+  -0.368,
+  -0.368,
+  0.0
+ ],
+ "max": [
+  0.368,
+  0.368,
+  1.794
+ ],
+ "size": [
+  0.74,
+  0.74,
+  1.79
+ ],
+ "pixels": 65792,
+ "tris": [
+  568,
+  302,
+  194
+ ],
+ "verts": [
+  841,
+  468,
+  312
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 12,
+ "materials": [
+  {
+   "name": "GoldPiston",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "PistonGlow",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 30.2,
+ "ok": true
+}

@@ -1,0 +1,55 @@
+{
+ "key": "simrig",
+ "place": "floor",
+ "collision": 36,
+ "min": [
+  -0.905,
+  -0.68,
+  0.0
+ ],
+ "max": [
+  0.905,
+  0.86,
+  1.25
+ ],
+ "size": [
+  1.81,
+  1.54,
+  1.25
+ ],
+ "pixels": 65536,
+ "tris": [
+  458,
+  294,
+  198
+ ],
+ "verts": [
+  763,
+  516,
+  370
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 18,
+ "materials": [
+  {
+   "name": "SimRig",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "SimRigScreens",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 30.3,
+ "ok": true
+}

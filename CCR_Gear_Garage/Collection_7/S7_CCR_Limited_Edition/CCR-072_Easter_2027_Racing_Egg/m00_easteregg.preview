@@ -1,0 +1,19 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_7\S7_CCR_Limited_Edition\CCR-072_Easter_2027_Racing_Egg\m00_easteregg.model</Model>
+  <Material>
+    <Name>EasterEgg</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_7\S7_CCR_Limited_Edition\CCR-072_Easter_2027_Racing_Egg\t00_easteregg.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>EasterBand</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_7\S7_CCR_Limited_Edition\CCR-072_Easter_2027_Racing_Egg\t01_easteregg.png</colormap>
+    <lit>0</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

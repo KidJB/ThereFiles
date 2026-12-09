@@ -1,0 +1,28 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_9\S2_Professional_Racer\CCR-090_Wind_Tunnel_Display\m00_windtunnel.model</Model>
+  <Material>
+    <Name>WindTunnel</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_9\S2_Professional_Racer\CCR-090_Wind_Tunnel_Display\t00_windtunnel.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>WindTunnelGlow</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_9\S2_Professional_Racer\CCR-090_Wind_Tunnel_Display\t01_windtunnel.png</colormap>
+    <lit>0</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>WindTunnelGlass</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_9\S2_Professional_Racer\CCR-090_Wind_Tunnel_Display\t02_windtunnel.jpg</colormap>
+    <opacitymap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_9\S2_Professional_Racer\CCR-090_Wind_Tunnel_Display\t02_windtunnel_opacity.jpg</opacitymap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

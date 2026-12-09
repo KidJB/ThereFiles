@@ -1,0 +1,62 @@
+{
+ "key": "sparkplug",
+ "place": "floor",
+ "collision": 24,
+ "min": [
+  -0.262,
+  -0.262,
+  0.0
+ ],
+ "max": [
+  0.262,
+  0.262,
+  1.675
+ ],
+ "size": [
+  0.52,
+  0.52,
+  1.67
+ ],
+ "pixels": 71680,
+ "tris": [
+  698,
+  384,
+  186
+ ],
+ "verts": [
+  782,
+  480,
+  258
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 12,
+ "materials": [
+  {
+   "name": "SparkPlug",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "SparkGlow",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "SparkHalo",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 29.4,
+ "ok": true
+}

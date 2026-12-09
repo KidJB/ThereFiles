@@ -1,0 +1,55 @@
+{
+ "key": "pitspeed",
+ "place": "floor",
+ "collision": 36,
+ "min": [
+  -0.373,
+  -0.25,
+  0.0
+ ],
+ "max": [
+  0.373,
+  0.25,
+  1.864
+ ],
+ "size": [
+  0.75,
+  0.5,
+  1.86
+ ],
+ "pixels": 66560,
+ "tris": [
+  330,
+  230,
+  134
+ ],
+ "verts": [
+  404,
+  310,
+  244
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 18,
+ "materials": [
+  {
+   "name": "PitSpeed",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "PitSpeedLamp",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 18.3,
+ "ok": true
+}

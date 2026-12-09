@@ -1,0 +1,56 @@
+{
+ "key": "tiretable",
+ "place": "floor",
+ "collision": 12,
+ "min": [
+  -0.41,
+  -0.41,
+  0.0
+ ],
+ "max": [
+  0.41,
+  0.41,
+  0.377
+ ],
+ "size": [
+  0.82,
+  0.82,
+  0.38
+ ],
+ "pixels": 73728,
+ "tris": [
+  620,
+  348,
+  212
+ ],
+ "verts": [
+  656,
+  410,
+  236
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 6,
+ "materials": [
+  {
+   "name": "TireTable",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "TireGlass",
+   "lit": true,
+   "maps": [
+    "color",
+    "opacity"
+   ]
+  }
+ ],
+ "kb": 25.5,
+ "ok": true
+}

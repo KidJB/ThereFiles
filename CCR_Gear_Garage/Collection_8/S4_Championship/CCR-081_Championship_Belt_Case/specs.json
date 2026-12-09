@@ -1,0 +1,70 @@
+{
+ "key": "champbelt",
+ "place": "wall",
+ "collision": 12,
+ "min": [
+  -0.55,
+  -0.12,
+  0.0
+ ],
+ "max": [
+  0.55,
+  0.0,
+  0.72
+ ],
+ "size": [
+  1.1,
+  0.12,
+  0.72
+ ],
+ "pixels": 78848,
+ "tris": [
+  676,
+  300,
+  140
+ ],
+ "verts": [
+  930,
+  464,
+  246
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 6,
+ "materials": [
+  {
+   "name": "ChampBelt",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "ChampBeltLED",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "ChampBeltHalo",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "ChampBeltGlass",
+   "lit": true,
+   "maps": [
+    "color",
+    "opacity"
+   ]
+  }
+ ],
+ "kb": 30.8,
+ "ok": true
+}

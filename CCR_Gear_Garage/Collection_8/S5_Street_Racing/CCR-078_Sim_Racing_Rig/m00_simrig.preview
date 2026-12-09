@@ -1,0 +1,19 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_8\S5_Street_Racing\CCR-078_Sim_Racing_Rig\m00_simrig.model</Model>
+  <Material>
+    <Name>SimRig</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_8\S5_Street_Racing\CCR-078_Sim_Racing_Rig\t00_simrig.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>SimRigScreens</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_8\S5_Street_Racing\CCR-078_Sim_Racing_Rig\t01_simrig.png</colormap>
+    <lit>0</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

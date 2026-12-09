@@ -1,0 +1,27 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_6\S7_CCR_Limited_Edition\CCR-062_Lucky_Lap_Horseshoe_2027\m00_luckyshoe.model</Model>
+  <Material>
+    <Name>LuckyShoe</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_6\S7_CCR_Limited_Edition\CCR-062_Lucky_Lap_Horseshoe_2027\t00_luckyshoe.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>LuckyNeon</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_6\S7_CCR_Limited_Edition\CCR-062_Lucky_Lap_Horseshoe_2027\t01_luckyshoe.png</colormap>
+    <lit>0</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>LuckyHalo</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_6\S7_CCR_Limited_Edition\CCR-062_Lucky_Lap_Horseshoe_2027\t02_luckyshoe.png</colormap>
+    <lit>0</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>5</drawmode>
+  </Material>
+</Preview>

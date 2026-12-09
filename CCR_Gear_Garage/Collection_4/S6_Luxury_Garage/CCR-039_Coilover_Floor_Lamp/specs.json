@@ -1,0 +1,55 @@
+{
+ "key": "coilamp",
+ "place": "floor",
+ "collision": 36,
+ "min": [
+  -0.223,
+  -0.223,
+  0.0
+ ],
+ "max": [
+  0.223,
+  0.223,
+  1.584
+ ],
+ "size": [
+  0.45,
+  0.45,
+  1.58
+ ],
+ "pixels": 65536,
+ "tris": [
+  880,
+  402,
+  120
+ ],
+ "verts": [
+  1053,
+  577,
+  189
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 18,
+ "materials": [
+  {
+   "name": "CoilLamp",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "CoilLampGlow",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 35.1,
+ "ok": true
+}

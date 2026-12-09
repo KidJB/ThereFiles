@@ -1,0 +1,55 @@
+{
+ "key": "streamliner",
+ "place": "floor",
+ "collision": 24,
+ "min": [
+  -1.2,
+  -0.302,
+  0.0
+ ],
+ "max": [
+  1.2,
+  0.302,
+  1.0
+ ],
+ "size": [
+  2.4,
+  0.6,
+  1.0
+ ],
+ "pixels": 73728,
+ "tris": [
+  580,
+  340,
+  118
+ ],
+ "verts": [
+  542,
+  402,
+  148
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 12,
+ "materials": [
+  {
+   "name": "Streamliner",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "StreamlinerGlow",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 21.8,
+ "ok": true
+}

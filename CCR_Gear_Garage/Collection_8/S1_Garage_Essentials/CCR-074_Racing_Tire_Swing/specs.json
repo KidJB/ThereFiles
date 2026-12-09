@@ -1,0 +1,48 @@
+{
+ "key": "tireswing",
+ "place": "floor",
+ "collision": 48,
+ "min": [
+  -0.92,
+  -0.6,
+  0.0
+ ],
+ "max": [
+  0.92,
+  0.6,
+  2.168
+ ],
+ "size": [
+  1.84,
+  1.2,
+  2.17
+ ],
+ "pixels": 32768,
+ "tris": [
+  448,
+  312,
+  132
+ ],
+ "verts": [
+  524,
+  378,
+  168
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 24,
+ "materials": [
+  {
+   "name": "TireSwing",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 21.1,
+ "ok": true
+}

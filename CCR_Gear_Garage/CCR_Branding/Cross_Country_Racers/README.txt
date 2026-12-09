@@ -7,3 +7,5 @@ ccr_flame_logo_from_wordmark.png      a sharper CCR made from the C of CROSS, th
 ccr_flame_logo_clean.png              the same letters on one smooth brown back, without the scraps the cutting left (not used on an item now)
 ccr_flame_logo_flat.png               only the letters, flat, with a white edge and no brown: used on the giant trophy CCR-032
                                       (both made by tools/gxcrlogo.py; the _outline.json files hold the shapes)
+
+2026-12-09: at the user's request the 2026 BABS & CCR Christmas models (E:\blender_mcp\There FIles\BABS_CCR_Christmas_2026) also use these marks (flame CCR, wordmark; flat letters for engraving), never the Gear Garage logos.

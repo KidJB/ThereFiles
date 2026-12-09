@@ -1,0 +1,55 @@
+{
+ "key": "shopfan",
+ "place": "floor",
+ "collision": 24,
+ "min": [
+  -0.375,
+  -0.26,
+  0.0
+ ],
+ "max": [
+  0.375,
+  0.26,
+  1.42
+ ],
+ "size": [
+  0.75,
+  0.52,
+  1.42
+ ],
+ "pixels": 49152,
+ "tris": [
+  624,
+  438,
+  222
+ ],
+ "verts": [
+  716,
+  556,
+  306
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 12,
+ "materials": [
+  {
+   "name": "ShopFan",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "ShopFanGuard",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 30.5,
+ "ok": true
+}

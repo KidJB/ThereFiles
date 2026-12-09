@@ -1,0 +1,62 @@
+{
+ "key": "raceheart",
+ "place": "wall",
+ "collision": 12,
+ "min": [
+  -0.5,
+  -0.049,
+  0.0
+ ],
+ "max": [
+  0.5,
+  0.0,
+  1.0
+ ],
+ "size": [
+  1.0,
+  0.05,
+  1.0
+ ],
+ "pixels": 82176,
+ "tris": [
+  628,
+  332,
+  154
+ ],
+ "verts": [
+  619,
+  408,
+  198
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 6,
+ "materials": [
+  {
+   "name": "RaceHeart",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "RaceHeartNeon",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "RaceHeartHalo",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 24.0,
+ "ok": true
+}

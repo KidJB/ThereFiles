@@ -1,0 +1,48 @@
+{
+ "key": "directorchair",
+ "place": "floor",
+ "collision": 24,
+ "min": [
+  -0.3,
+  -0.26,
+  0.0
+ ],
+ "max": [
+  0.3,
+  0.258,
+  1.22
+ ],
+ "size": [
+  0.6,
+  0.52,
+  1.22
+ ],
+ "pixels": 32768,
+ "tris": [
+  320,
+  220,
+  138
+ ],
+ "verts": [
+  536,
+  348,
+  270
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 12,
+ "materials": [
+  {
+   "name": "DirectorChair",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 21.1,
+ "ok": true
+}

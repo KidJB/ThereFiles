@@ -1,0 +1,55 @@
+{
+ "key": "trunksofa",
+ "place": "floor",
+ "collision": 48,
+ "min": [
+  -0.9,
+  -0.54,
+  0.0
+ ],
+ "max": [
+  0.9,
+  0.45,
+  0.977
+ ],
+ "size": [
+  1.8,
+  0.99,
+  0.98
+ ],
+ "pixels": 66560,
+ "tris": [
+  632,
+  408,
+  176
+ ],
+ "verts": [
+  1038,
+  683,
+  310
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 24,
+ "materials": [
+  {
+   "name": "TailSofa",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "TailLights",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 37.5,
+ "ok": true
+}

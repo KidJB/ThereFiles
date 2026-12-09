@@ -1,0 +1,48 @@
+{
+ "key": "nitrousrack",
+ "place": "floor",
+ "collision": 24,
+ "min": [
+  -0.36,
+  -0.16,
+  0.0
+ ],
+ "max": [
+  0.36,
+  0.16,
+  0.82
+ ],
+ "size": [
+  0.72,
+  0.32,
+  0.82
+ ],
+ "pixels": 65536,
+ "tris": [
+  802,
+  440,
+  100
+ ],
+ "verts": [
+  1018,
+  636,
+  171
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 12,
+ "materials": [
+  {
+   "name": "NitrousRack",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 34.8,
+ "ok": true
+}

@@ -1,0 +1,48 @@
+{
+ "key": "umbrella",
+ "place": "floor",
+ "collision": 24,
+ "min": [
+  -1.0,
+  -1.0,
+  0.0
+ ],
+ "max": [
+  1.0,
+  1.0,
+  2.38
+ ],
+ "size": [
+  2.0,
+  2.0,
+  2.38
+ ],
+ "pixels": 65536,
+ "tris": [
+  246,
+  218,
+  104
+ ],
+ "verts": [
+  404,
+  382,
+  168
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 12,
+ "materials": [
+  {
+   "name": "Umbrella",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 17.6,
+ "ok": true
+}

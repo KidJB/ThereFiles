@@ -1,0 +1,19 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_8\S7_CCR_Limited_Edition\CCR-082_Summer_2027_Racing_Surfboard\m00_surfboard.model</Model>
+  <Material>
+    <Name>Surfboard</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_8\S7_CCR_Limited_Edition\CCR-082_Summer_2027_Racing_Surfboard\t00_surfboard.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>SurfboardGlow</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_8\S7_CCR_Limited_Edition\CCR-082_Summer_2027_Racing_Surfboard\t01_surfboard.png</colormap>
+    <lit>0</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

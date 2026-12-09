@@ -1,0 +1,19 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_6\S4_Championship\CCR-061_Victory_Lane_Arch\m00_victoryarch.model</Model>
+  <Material>
+    <Name>VictoryArch</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_6\S4_Championship\CCR-061_Victory_Lane_Arch\t00_victoryarch.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>VictoryGlow</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_6\S4_Championship\CCR-061_Victory_Lane_Arch\t01_victoryarch.png</colormap>
+    <lit>0</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

@@ -1,0 +1,27 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_5\S7_CCR_Limited_Edition\CCR-052_Valentines_2027_Racing_Heart\m00_raceheart.model</Model>
+  <Material>
+    <Name>RaceHeart</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_5\S7_CCR_Limited_Edition\CCR-052_Valentines_2027_Racing_Heart\t00_raceheart.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>RaceHeartNeon</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_5\S7_CCR_Limited_Edition\CCR-052_Valentines_2027_Racing_Heart\t01_raceheart.png</colormap>
+    <lit>0</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>RaceHeartHalo</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_5\S7_CCR_Limited_Edition\CCR-052_Valentines_2027_Racing_Heart\t02_raceheart.png</colormap>
+    <lit>0</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>5</drawmode>
+  </Material>
+</Preview>

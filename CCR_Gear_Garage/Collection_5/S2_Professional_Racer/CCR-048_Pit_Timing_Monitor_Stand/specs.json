@@ -1,0 +1,55 @@
+{
+ "key": "timingstand",
+ "place": "floor",
+ "collision": 24,
+ "min": [
+  -0.36,
+  -0.23,
+  0.0
+ ],
+ "max": [
+  0.36,
+  0.23,
+  2.13
+ ],
+ "size": [
+  0.72,
+  0.46,
+  2.13
+ ],
+ "pixels": 98304,
+ "tris": [
+  406,
+  256,
+  130
+ ],
+ "verts": [
+  680,
+  488,
+  260
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 12,
+ "materials": [
+  {
+   "name": "TimingStand",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "TimingScreens",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 26.1,
+ "ok": true
+}

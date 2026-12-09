@@ -1,0 +1,62 @@
+{
+ "key": "grille",
+ "place": "wall",
+ "collision": 24,
+ "min": [
+  -0.6,
+  -0.183,
+  0.0
+ ],
+ "max": [
+  0.6,
+  0.0,
+  0.95
+ ],
+ "size": [
+  1.2,
+  0.18,
+  0.95
+ ],
+ "pixels": 90112,
+ "tris": [
+  738,
+  424,
+  192
+ ],
+ "verts": [
+  937,
+  596,
+  298
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 12,
+ "materials": [
+  {
+   "name": "GrilleBoard",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "GrilleInsert",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "GrilleLights",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 34.8,
+ "ok": true
+}

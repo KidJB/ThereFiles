@@ -1,0 +1,55 @@
+{
+ "key": "easteregg",
+ "place": "floor",
+ "collision": 24,
+ "min": [
+  -0.499,
+  -0.595,
+  0.0
+ ],
+ "max": [
+  0.556,
+  0.36,
+  0.931
+ ],
+ "size": [
+  1.06,
+  0.95,
+  0.93
+ ],
+ "pixels": 67584,
+ "tris": [
+  856,
+  420,
+  160
+ ],
+ "verts": [
+  675,
+  453,
+  150
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 12,
+ "materials": [
+  {
+   "name": "EasterEgg",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "EasterBand",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 26.7,
+ "ok": true
+}

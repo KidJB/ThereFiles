@@ -1,0 +1,63 @@
+{
+ "key": "windtunnel",
+ "place": "floor",
+ "collision": 12,
+ "min": [
+  -1.1,
+  -0.402,
+  0.0
+ ],
+ "max": [
+  1.1,
+  0.4,
+  0.98
+ ],
+ "size": [
+  2.2,
+  0.8,
+  0.98
+ ],
+ "pixels": 73728,
+ "tris": [
+  308,
+  244,
+  194
+ ],
+ "verts": [
+  467,
+  396,
+  360
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 6,
+ "materials": [
+  {
+   "name": "WindTunnel",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "WindTunnelGlow",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "WindTunnelGlass",
+   "lit": true,
+   "maps": [
+    "color",
+    "opacity"
+   ]
+  }
+ ],
+ "kb": 22.6,
+ "ok": true
+}

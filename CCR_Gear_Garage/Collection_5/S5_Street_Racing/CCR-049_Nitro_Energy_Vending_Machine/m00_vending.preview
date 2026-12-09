@@ -1,0 +1,19 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_5\S5_Street_Racing\CCR-049_Nitro_Energy_Vending_Machine\m00_vending.model</Model>
+  <Material>
+    <Name>Vending</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_5\S5_Street_Racing\CCR-049_Nitro_Energy_Vending_Machine\t00_vending.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>VendingGlow</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_5\S5_Street_Racing\CCR-049_Nitro_Energy_Vending_Machine\t01_vending.png</colormap>
+    <lit>0</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

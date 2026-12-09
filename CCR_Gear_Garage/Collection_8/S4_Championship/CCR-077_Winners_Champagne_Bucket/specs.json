@@ -1,0 +1,48 @@
+{
+ "key": "champagne",
+ "place": "floor",
+ "collision": 36,
+ "min": [
+  -0.22,
+  -0.22,
+  0.0
+ ],
+ "max": [
+  0.427,
+  0.22,
+  1.411
+ ],
+ "size": [
+  0.65,
+  0.44,
+  1.41
+ ],
+ "pixels": 32768,
+ "tris": [
+  802,
+  418,
+  142
+ ],
+ "verts": [
+  821,
+  512,
+  214
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 18,
+ "materials": [
+  {
+   "name": "Champagne",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 30.7,
+ "ok": true
+}

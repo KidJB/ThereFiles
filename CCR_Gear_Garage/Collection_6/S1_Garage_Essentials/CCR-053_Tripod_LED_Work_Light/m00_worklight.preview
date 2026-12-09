@@ -1,0 +1,27 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_6\S1_Garage_Essentials\CCR-053_Tripod_LED_Work_Light\m00_worklight.model</Model>
+  <Material>
+    <Name>WorkLight</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_6\S1_Garage_Essentials\CCR-053_Tripod_LED_Work_Light\t00_worklight.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>WorkLightLED</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_6\S1_Garage_Essentials\CCR-053_Tripod_LED_Work_Light\t01_worklight.png</colormap>
+    <lit>0</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>WorkLightBloom</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_6\S1_Garage_Essentials\CCR-053_Tripod_LED_Work_Light\t02_worklight.png</colormap>
+    <lit>0</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>5</drawmode>
+  </Material>
+</Preview>

@@ -1,0 +1,55 @@
+{
+ "key": "hauler",
+ "place": "floor",
+ "collision": 24,
+ "min": [
+  -1.26,
+  -0.252,
+  0.0
+ ],
+ "max": [
+  1.04,
+  0.25,
+  0.64
+ ],
+ "size": [
+  2.3,
+  0.5,
+  0.64
+ ],
+ "pixels": 66048,
+ "tris": [
+  498,
+  346,
+  176
+ ],
+ "verts": [
+  765,
+  628,
+  326
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 12,
+ "materials": [
+  {
+   "name": "Hauler",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "HaulerLights",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 31.7,
+ "ok": true
+}

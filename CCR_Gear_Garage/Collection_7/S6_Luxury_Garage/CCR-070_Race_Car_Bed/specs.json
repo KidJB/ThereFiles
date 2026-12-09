@@ -1,0 +1,55 @@
+{
+ "key": "carbed",
+ "place": "floor",
+ "collision": 24,
+ "min": [
+  -0.66,
+  -1.223,
+  0.0
+ ],
+ "max": [
+  0.66,
+  1.14,
+  1.034
+ ],
+ "size": [
+  1.32,
+  2.36,
+  1.03
+ ],
+ "pixels": 66048,
+ "tris": [
+  406,
+  342,
+  214
+ ],
+ "verts": [
+  616,
+  550,
+  388
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 12,
+ "materials": [
+  {
+   "name": "CarBed",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "CarBedLights",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 28.7,
+ "ok": true
+}

@@ -1,0 +1,27 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_9\S7_CCR_Limited_Edition\CCR-092_Halloween_2027_Pumpkin_Racer\m00_pumpkin.model</Model>
+  <Material>
+    <Name>Pumpkin</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_9\S7_CCR_Limited_Edition\CCR-092_Halloween_2027_Pumpkin_Racer\t00_pumpkin.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>PumpkinBand</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_9\S7_CCR_Limited_Edition\CCR-092_Halloween_2027_Pumpkin_Racer\t01_pumpkin.png</colormap>
+    <lit>0</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>PumpkinGlow</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_9\S7_CCR_Limited_Edition\CCR-092_Halloween_2027_Pumpkin_Racer\t02_pumpkin.png</colormap>
+    <lit>0</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>5</drawmode>
+  </Material>
+</Preview>

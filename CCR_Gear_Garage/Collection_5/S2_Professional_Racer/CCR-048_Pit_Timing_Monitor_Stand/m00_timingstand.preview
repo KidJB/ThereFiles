@@ -1,0 +1,19 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_5\S2_Professional_Racer\CCR-048_Pit_Timing_Monitor_Stand\m00_timingstand.model</Model>
+  <Material>
+    <Name>TimingStand</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_5\S2_Professional_Racer\CCR-048_Pit_Timing_Monitor_Stand\t00_timingstand.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>TimingScreens</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_5\S2_Professional_Racer\CCR-048_Pit_Timing_Monitor_Stand\t01_timingstand.png</colormap>
+    <lit>0</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

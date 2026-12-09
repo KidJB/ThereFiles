@@ -1,0 +1,62 @@
+{
+ "key": "worklight",
+ "place": "floor",
+ "collision": 24,
+ "min": [
+  -0.415,
+  -0.387,
+  0.0
+ ],
+ "max": [
+  0.415,
+  0.44,
+  1.77
+ ],
+ "size": [
+  0.83,
+  0.83,
+  1.77
+ ],
+ "pixels": 40960,
+ "tris": [
+  562,
+  406,
+  160
+ ],
+ "verts": [
+  838,
+  612,
+  278
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 12,
+ "materials": [
+  {
+   "name": "WorkLight",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "WorkLightLED",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "WorkLightBloom",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 32.3,
+ "ok": true
+}

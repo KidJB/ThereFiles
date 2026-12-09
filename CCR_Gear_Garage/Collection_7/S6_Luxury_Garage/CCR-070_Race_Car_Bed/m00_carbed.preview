@@ -1,0 +1,19 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_7\S6_Luxury_Garage\CCR-070_Race_Car_Bed\m00_carbed.model</Model>
+  <Material>
+    <Name>CarBed</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_7\S6_Luxury_Garage\CCR-070_Race_Car_Bed\t00_carbed.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>CarBedLights</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_7\S6_Luxury_Garage\CCR-070_Race_Car_Bed\t01_carbed.png</colormap>
+    <lit>0</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

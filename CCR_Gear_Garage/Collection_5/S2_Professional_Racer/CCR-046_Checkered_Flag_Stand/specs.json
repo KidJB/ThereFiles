@@ -1,0 +1,48 @@
+{
+ "key": "flagstand",
+ "place": "floor",
+ "collision": 24,
+ "min": [
+  -0.753,
+  -0.21,
+  0.0
+ ],
+ "max": [
+  0.698,
+  0.21,
+  1.572
+ ],
+ "size": [
+  1.45,
+  0.42,
+  1.57
+ ],
+ "pixels": 65536,
+ "tris": [
+  372,
+  316,
+  104
+ ],
+ "verts": [
+  536,
+  479,
+  146
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 12,
+ "materials": [
+  {
+   "name": "FlagStand",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 21.8,
+ "ok": true
+}

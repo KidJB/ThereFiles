@@ -1,0 +1,55 @@
+{
+ "key": "oilshelf",
+ "place": "wall",
+ "collision": 12,
+ "min": [
+  -0.4,
+  -0.216,
+  0.0
+ ],
+ "max": [
+  0.4,
+  0.0,
+  0.75
+ ],
+ "size": [
+  0.8,
+  0.22,
+  0.75
+ ],
+ "pixels": 98304,
+ "tris": [
+  792,
+  408,
+  182
+ ],
+ "verts": [
+  1225,
+  694,
+  312
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 6,
+ "materials": [
+  {
+   "name": "OilShelf",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "OilLabels",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 41.2,
+ "ok": true
+}

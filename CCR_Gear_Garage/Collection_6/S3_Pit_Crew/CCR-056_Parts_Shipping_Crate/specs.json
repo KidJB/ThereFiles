@@ -1,0 +1,48 @@
+{
+ "key": "partscrate",
+ "place": "floor",
+ "collision": 24,
+ "min": [
+  -0.406,
+  -0.281,
+  0.0
+ ],
+ "max": [
+  0.719,
+  0.281,
+  0.697
+ ],
+ "size": [
+  1.13,
+  0.56,
+  0.7
+ ],
+ "pixels": 65536,
+ "tris": [
+  472,
+  308,
+  110
+ ],
+ "verts": [
+  633,
+  435,
+  188
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 12,
+ "materials": [
+  {
+   "name": "PartsCrate",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 23.7,
+ "ok": true
+}

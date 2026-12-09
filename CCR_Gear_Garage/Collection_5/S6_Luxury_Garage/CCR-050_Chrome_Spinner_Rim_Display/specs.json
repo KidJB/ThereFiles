@@ -1,0 +1,62 @@
+{
+ "key": "rimdisplay",
+ "place": "wall",
+ "collision": 12,
+ "min": [
+  -0.5,
+  -0.266,
+  0.0
+ ],
+ "max": [
+  0.5,
+  0.0,
+  1.06
+ ],
+ "size": [
+  1.0,
+  0.27,
+  1.06
+ ],
+ "pixels": 82944,
+ "tris": [
+  664,
+  378,
+  178
+ ],
+ "verts": [
+  759,
+  520,
+  250
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 6,
+ "materials": [
+  {
+   "name": "RimDisplay",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "RimNeon",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "RimHalo",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 29.4,
+ "ok": true
+}

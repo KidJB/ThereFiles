@@ -1,0 +1,55 @@
+{
+ "key": "victoryarch",
+ "place": "floor",
+ "collision": 48,
+ "min": [
+  -1.4,
+  -0.5,
+  0.0
+ ],
+ "max": [
+  1.4,
+  0.5,
+  3.85
+ ],
+ "size": [
+  2.8,
+  1.0,
+  3.85
+ ],
+ "pixels": 98304,
+ "tris": [
+  302,
+  176,
+  92
+ ],
+ "verts": [
+  568,
+  327,
+  175
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 24,
+ "materials": [
+  {
+   "name": "VictoryArch",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "VictoryGlow",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 19.8,
+ "ok": true
+}

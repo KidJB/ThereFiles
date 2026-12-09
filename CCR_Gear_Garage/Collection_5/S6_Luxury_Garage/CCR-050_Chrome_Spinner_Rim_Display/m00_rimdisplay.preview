@@ -1,0 +1,27 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_5\S6_Luxury_Garage\CCR-050_Chrome_Spinner_Rim_Display\m00_rimdisplay.model</Model>
+  <Material>
+    <Name>RimDisplay</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_5\S6_Luxury_Garage\CCR-050_Chrome_Spinner_Rim_Display\t00_rimdisplay.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>RimNeon</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_5\S6_Luxury_Garage\CCR-050_Chrome_Spinner_Rim_Display\t01_rimdisplay.png</colormap>
+    <lit>0</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>RimHalo</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_5\S6_Luxury_Garage\CCR-050_Chrome_Spinner_Rim_Display\t02_rimdisplay.png</colormap>
+    <lit>0</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>5</drawmode>
+  </Material>
+</Preview>

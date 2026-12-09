@@ -1,0 +1,48 @@
+{
+ "key": "pitpasses",
+ "place": "wall",
+ "collision": 12,
+ "min": [
+  -0.4,
+  -0.066,
+  0.0
+ ],
+ "max": [
+  0.4,
+  0.0,
+  0.7
+ ],
+ "size": [
+  0.8,
+  0.07,
+  0.7
+ ],
+ "pixels": 65536,
+ "tris": [
+  200,
+  168,
+  102
+ ],
+ "verts": [
+  370,
+  314,
+  198
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 6,
+ "materials": [
+  {
+   "name": "PitPasses",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 15.9,
+ "ok": true
+}

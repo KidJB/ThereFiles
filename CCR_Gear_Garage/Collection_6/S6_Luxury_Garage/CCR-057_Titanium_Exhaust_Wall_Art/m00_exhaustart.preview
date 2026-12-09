@@ -1,0 +1,19 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_6\S6_Luxury_Garage\CCR-057_Titanium_Exhaust_Wall_Art\m00_exhaustart.model</Model>
+  <Material>
+    <Name>ExhaustArt</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_6\S6_Luxury_Garage\CCR-057_Titanium_Exhaust_Wall_Art\t00_exhaustart.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>ExhaustHeat</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_6\S6_Luxury_Garage\CCR-057_Titanium_Exhaust_Wall_Art\t01_exhaustart.png</colormap>
+    <lit>0</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

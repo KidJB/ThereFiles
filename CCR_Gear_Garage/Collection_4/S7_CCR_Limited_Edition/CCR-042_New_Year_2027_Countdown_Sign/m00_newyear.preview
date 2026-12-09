@@ -1,0 +1,27 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_4\S7_CCR_Limited_Edition\CCR-042_New_Year_2027_Countdown_Sign\m00_newyear.model</Model>
+  <Material>
+    <Name>NewYearBoard</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_4\S7_CCR_Limited_Edition\CCR-042_New_Year_2027_Countdown_Sign\t00_newyear.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>NewYearLights</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_4\S7_CCR_Limited_Edition\CCR-042_New_Year_2027_Countdown_Sign\t01_newyear.png</colormap>
+    <lit>0</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>NewYearGlow</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_4\S7_CCR_Limited_Edition\CCR-042_New_Year_2027_Countdown_Sign\t02_newyear.png</colormap>
+    <lit>0</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>5</drawmode>
+  </Material>
+</Preview>

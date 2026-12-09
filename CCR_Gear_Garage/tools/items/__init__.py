@@ -52,10 +52,65 @@ ITEMS = [
     ("nitrousrack", 40, "Nitrous_Bottle_Rack", 5, "Epic", "Vehicle"),
     ("grille", 41, "Hot_Rod_Grille_Wall_Display", 6, "Legendary", "Vehicle"),
     ("newyear", 42, "New_Year_2027_Countdown_Sign", 7, "Limited Edition", "Fun & Unusual"),
+    # Collection 5 (Collection_5/)
+    ("pitcones", 43, "Pit_Lane_Cone_Stack", 3, "Common", "Pit Crew Equipment"),
+    ("oilshelf", 44, "Motor_Oil_Wall_Shelf", 1, "Common", "Garage"),
+    ("wheelgun", 45, "Pit_Wheel_Gun_Station", 3, "Uncommon", "Pit Crew Equipment"),
+    ("flagstand", 46, "Checkered_Flag_Stand", 2, "Uncommon", "Racing Equipment"),
+    ("tiretable", 47, "Race_Tire_Coffee_Table", 6, "Rare", "Garage"),
+    ("timingstand", 48, "Pit_Timing_Monitor_Stand", 2, "Rare", "Racing Equipment"),
+    ("vending", 49, "Nitro_Energy_Vending_Machine", 5, "Epic", "Racer Lifestyle"),
+    ("rimdisplay", 50, "Chrome_Spinner_Rim_Display", 6, "Epic", "Vehicle"),
+    ("goldpiston", 51, "Golden_Piston_Monument", 4, "Legendary", "Trophies & Achievements"),
+    ("raceheart", 52, "Valentines_2027_Racing_Heart", 7, "Limited Edition", "Fun & Unusual"),
+    # Collection 6 (Collection_6/)
+    ("worklight", 53, "Tripod_LED_Work_Light", 1, "Common", "Garage"),
+    ("pitpasses", 54, "Pit_Pass_Wall_Board", 3, "Common", "Pit Crew Equipment"),
+    ("enginehoist", 55, "Engine_Hoist_Crane", 1, "Uncommon", "Garage"),
+    ("partscrate", 56, "Parts_Shipping_Crate", 3, "Uncommon", "Vehicle"),
+    ("exhaustart", 57, "Titanium_Exhaust_Wall_Art", 6, "Rare", "Vehicle"),
+    ("directorchair", 58, "Pit_Wall_Director_Chair", 2, "Rare", "Racing Equipment"),
+    ("shifter", 59, "Giant_Gear_Shifter_Sculpture", 5, "Epic", "Fun & Unusual"),
+    ("trunksofa", 60, "Muscle_Car_Tail_Sofa", 6, "Epic", "Garage"),
+    ("victoryarch", 61, "Victory_Lane_Arch", 4, "Legendary", "Trophies & Achievements"),
+    ("luckyshoe", 62, "Lucky_Lap_Horseshoe_2027", 7, "Limited Edition", "Fun & Unusual"),
+    # Collection 7 (Collection_7/)
+    ("pitspeed", 63, "Pit_Lane_Speed_Limit_Sign", 3, "Common", "Pit Crew Equipment"),
+    ("platewall", 64, "Street_Plate_Wall_Collection", 5, "Common", "Vehicle"),
+    ("workbench", 65, "Mechanic_Workbench", 1, "Uncommon", "Garage"),
+    ("lockers", 66, "Pit_Crew_Locker_Bank", 3, "Uncommon", "Pit Crew Equipment"),
+    ("sparkplug", 67, "Spark_Plug_Floor_Lamp", 5, "Rare", "Fun & Unusual"),
+    ("gokart", 68, "Mini_Go_Kart", 2, "Rare", "Vehicle"),
+    ("jukebox", 69, "Neon_Pit_Jukebox", 6, "Epic", "Racer Lifestyle"),
+    ("carbed", 70, "Race_Car_Bed", 6, "Epic", "Fun & Unusual"),
+    ("goldwrench", 71, "Golden_Wrench_Award", 4, "Legendary", "Trophies & Achievements"),
+    ("easteregg", 72, "Easter_2027_Racing_Egg", 7, "Limited Edition", "Fun & Unusual"),
+    # Collection 8 (Collection_8/)
+    ("lollipop", 73, "Pit_Lollipop_Sign_Stand", 3, "Common", "Pit Crew Equipment"),
+    ("tireswing", 74, "Racing_Tire_Swing", 1, "Common", "Fun & Unusual"),
+    ("partscart", 75, "Rolling_Parts_Cart", 1, "Uncommon", "Garage"),
+    ("umbrella", 76, "Pit_Wall_Umbrella", 3, "Uncommon", "Pit Crew Equipment"),
+    ("champagne", 77, "Winners_Champagne_Bucket", 4, "Rare", "Trophies & Achievements"),
+    ("simrig", 78, "Sim_Racing_Rig", 5, "Rare", "Racer Lifestyle"),
+    ("smoker", 79, "Fuel_Tank_BBQ_Smoker", 6, "Epic", "Racer Lifestyle"),
+    ("streamliner", 80, "Land_Speed_Streamliner", 2, "Epic", "Vehicle"),
+    ("champbelt", 81, "Championship_Belt_Case", 4, "Legendary", "Trophies & Achievements"),
+    ("surfboard", 82, "Summer_2027_Racing_Surfboard", 7, "Limited Edition", "Fun & Unusual"),
+    # Collection 9 (Collection_9/)
+    ("beanbag", 83, "Checkered_Bean_Bag", 5, "Common", "Racer Lifestyle"),
+    ("shopfan", 84, "Shop_Floor_Fan", 1, "Common", "Garage"),
+    ("carlift", 85, "Two_Post_Car_Lift", 1, "Uncommon", "Garage"),
+    ("waterstation", 86, "Pit_Crew_Water_Station", 3, "Uncommon", "Pit Crew Equipment"),
+    ("wingbench", 87, "Rear_Wing_Bench", 6, "Rare", "Fun & Unusual"),
+    ("hauler", 88, "Race_Team_Hauler_Model", 2, "Rare", "Vehicle"),
+    ("djbooth", 89, "Pit_DJ_Booth", 5, "Epic", "Racer Lifestyle"),
+    ("windtunnel", 90, "Wind_Tunnel_Display", 2, "Epic", "Racing Equipment"),
+    ("crystalspeedo", 91, "Crystal_Speedometer_Trophy", 4, "Legendary", "Trophies & Achievements"),
+    ("pumpkin", 92, "Halloween_2027_Pumpkin_Racer", 7, "Limited Edition", "Fun & Unusual"),
 ]
 BY = {r[0]: r for r in ITEMS}
-COLLECTIONS = {1: "Collection_1", 2: "Collection_2", 3: "Collection_3", 4: "Collection_4"}
-STARTS = [1, 11, 21, 31, 43]                                                   # first number of each collection (Collection 4 has the two trophies on top of its ten)
+COLLECTIONS = {n: f"Collection_{n}" for n in range(1, 10)}
+STARTS = [1, 11, 21, 31, 43, 53, 63, 73, 83]                                                 # first number of each collection (Collection 4 has the two trophies on top of its ten)
 NAMEABLE = {"xcrtrophy", "xcrceremony"}                                                       # items with a name engraved per copy (run.py --name)                     # top folder of each release of ten
 
 

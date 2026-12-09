@@ -1,0 +1,56 @@
+{
+ "key": "waterstation",
+ "place": "floor",
+ "collision": 24,
+ "min": [
+  -0.16,
+  -0.22,
+  0.0
+ ],
+ "max": [
+  0.62,
+  0.16,
+  1.46
+ ],
+ "size": [
+  0.78,
+  0.38,
+  1.46
+ ],
+ "pixels": 40960,
+ "tris": [
+  738,
+  442,
+  221
+ ],
+ "verts": [
+  816,
+  566,
+  338
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 12,
+ "materials": [
+  {
+   "name": "WaterStation",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "WaterStationJug",
+   "lit": true,
+   "maps": [
+    "color",
+    "opacity"
+   ]
+  }
+ ],
+ "kb": 32.9,
+ "ok": true
+}

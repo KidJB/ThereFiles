@@ -1,0 +1,11 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_8\S3_Pit_Crew\CCR-073_Pit_Lollipop_Sign_Stand\m00_lollipop.model</Model>
+  <Material>
+    <Name>Lollipop</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_8\S3_Pit_Crew\CCR-073_Pit_Lollipop_Sign_Stand\t00_lollipop.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

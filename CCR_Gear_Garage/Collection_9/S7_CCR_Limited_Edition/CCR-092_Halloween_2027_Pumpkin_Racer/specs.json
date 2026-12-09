@@ -1,0 +1,62 @@
+{
+ "key": "pumpkin",
+ "place": "floor",
+ "collision": 24,
+ "min": [
+  -0.503,
+  -0.503,
+  0.0
+ ],
+ "max": [
+  0.7,
+  0.503,
+  1.361
+ ],
+ "size": [
+  1.2,
+  1.01,
+  1.36
+ ],
+ "pixels": 90112,
+ "tris": [
+  738,
+  436,
+  168
+ ],
+ "verts": [
+  594,
+  396,
+  196
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 12,
+ "materials": [
+  {
+   "name": "Pumpkin",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "PumpkinBand",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "PumpkinGlow",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 24.5,
+ "ok": true
+}

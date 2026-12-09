@@ -78,7 +78,7 @@ def overview(keys=None, name="CCR_Gear_Garage_Collection", head="THE COLLECTION"
     else: logo(im, "ccr_gear_garage_wide", 30, 36, h=120); d.text((W - 34, 96), head, font=font(58), fill=PAPER, anchor="rm")
     for i, k in enumerate(keys):
         _, n, _, s, rar, _ = items.BY[k]; x, y = 20 + (i % C) * (cw + 20), top + 24 + (i // C) * (ch + 20); q = Image.open(os.path.join(RAW, k + "_hero.png")).convert("RGB").resize((cw, 334), Image.LANCZOS); im.paste(q, (x, y)); d.rectangle([x, y + 334, x + cw, y + ch], fill=(34, 36, 43)); d.rectangle([x, y + 334, x + cw, y + 340], fill=RAR[rar])
-        d.text((x + 16, y + 366), title(k), font=fitfont(title(k), cw - 110, 30), fill=PAPER, anchor="lm"); d.text((x + cw - 14, y + 366), items.item_id(k), font=font(22), fill=DIM, anchor="rm"); d.text((x + 16, y + 400), f"{rar}  |  {items.SERIES[s]}", font=font(22, "SemiBold"), fill=RAR[rar], anchor="lm")
+        d.text((x + 16, y + 366), title(k), font=fitfont(title(k), cw - 130, 30), fill=PAPER, anchor="lm"); d.text((x + cw - 14, y + 366), items.item_id(k), font=font(22), fill=DIM, anchor="rm"); d.text((x + 16, y + 400), f"{rar}  |  {items.SERIES[s]}", font=font(22, "SemiBold"), fill=RAR[rar], anchor="lm")
     im.save(os.path.join(PREV, name + ".png"), optimize=True); print("overview", name, im.size)
 
 

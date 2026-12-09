@@ -35,7 +35,7 @@ def paint(A):
     X0 = OUT[-2][0]; c = Cv(a, "door", .96, .66, lambda h, w: painted(h, w, "red", .46, .10, .01), key="cardoor"); P = lambda pts: c.poly([(x - X0, z) for x, z in pts])
     c.fill(c.poly([(0, 0), (.96, 0), (.96, .21), (.62, .135), (.30, .10), (0, .085)]), "black", .14)
     c.fill(c.line([(0, .10), (.30, .115), (.62, .15), (.96, .225)], .008), "white", .9)
-    c.fill(P(WIN), "black", .10); c.fill(c.line([(x - X0, z) for x, z in WIN], .006, closed=True), "white", .85)
+    c.fill(P(WIN), "steel", .30); c.fill(c.line([(x - X0, z) for x, z in WIN], .006, closed=True), "white", .85)
     c.logo(.24, .29, .27, .17, "print", mark="stack", name="Door")
     c.fill(c.disc(.64, .29, .135), "white", .92); c.fill(c.ring(.64, .29, .135, .010), "black", .14); c.text("38", .64, .29, .17, "black", .12, fnt="race", spacing=.02)
     for i, t in enumerate(("PIT CREW", "GEAR GARAGE")):
@@ -63,7 +63,7 @@ def build(m):
     m.prism(OUT, DY0, DY1, "door", side_reg="env_red", bevel=m.q(.008, .008, 0), back_reg="env_black", angle=40)
     quad(m, [(NX0, DY0 - .004, NZ0), (NX1, DY0 - .004, NZ0), (NX1, DY0 - .004, NZ1), (NX0, DY0 - .004, NZ1)], "net", orient=FR)
     if d < 2: m.box((-.12, DY0 - .004, .018), (.12, DY0, .068), "env_chrome", regs=dict(y="plaque"), skip="Y")
-    for x, z in ((-.38, .10), (.38, .10), (-.30, .40), (.38, .40)):
+    for x, z in ((-.42, .06), (.42, .06), (-.42, .40), (.42, .40)):
         cyl(m, (x, DY1, z), (x, 0, z), .014, m.q(8, 6, 4), "env_chrome", caps="")
         if d == 0: cyl(m, (x, DY0 - .006, z), (x, DY0, z), .012, 8, "env_chrome", "env_chrome", "a")
     m.col_box((-.48, DY0 - .006, 0), (.48, 0, .66))

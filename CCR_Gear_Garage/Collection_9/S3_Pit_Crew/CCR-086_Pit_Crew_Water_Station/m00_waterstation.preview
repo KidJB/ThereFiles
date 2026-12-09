@@ -1,0 +1,20 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_9\S3_Pit_Crew\CCR-086_Pit_Crew_Water_Station\m00_waterstation.model</Model>
+  <Material>
+    <Name>WaterStation</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_9\S3_Pit_Crew\CCR-086_Pit_Crew_Water_Station\t00_waterstation.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>WaterStationJug</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_9\S3_Pit_Crew\CCR-086_Pit_Crew_Water_Station\t01_waterstation.jpg</colormap>
+    <opacitymap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_9\S3_Pit_Crew\CCR-086_Pit_Crew_Water_Station\t01_waterstation_opacity.jpg</opacitymap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

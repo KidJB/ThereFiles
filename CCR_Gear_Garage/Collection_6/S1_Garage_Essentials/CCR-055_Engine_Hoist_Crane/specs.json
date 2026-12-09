@@ -1,0 +1,55 @@
+{
+ "key": "enginehoist",
+ "place": "floor",
+ "collision": 24,
+ "min": [
+  -0.4,
+  -1.002,
+  0.0
+ ],
+ "max": [
+  0.4,
+  0.534,
+  1.597
+ ],
+ "size": [
+  0.8,
+  1.54,
+  1.6
+ ],
+ "pixels": 69632,
+ "tris": [
+  658,
+  374,
+  194
+ ],
+ "verts": [
+  1139,
+  675,
+  374
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 12,
+ "materials": [
+  {
+   "name": "EngineHoist",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "HoistChain",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 39.8,
+ "ok": true
+}

@@ -1,0 +1,55 @@
+{
+ "key": "goldwrench",
+ "place": "floor",
+ "collision": 24,
+ "min": [
+  -0.75,
+  -0.32,
+  0.0
+ ],
+ "max": [
+  0.75,
+  0.32,
+  1.8
+ ],
+ "size": [
+  1.5,
+  0.64,
+  1.8
+ ],
+ "pixels": 81920,
+ "tris": [
+  542,
+  296,
+  194
+ ],
+ "verts": [
+  776,
+  439,
+  325
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 12,
+ "materials": [
+  {
+   "name": "GoldWrench",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "GoldWrenchHalo",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 28.8,
+ "ok": true
+}

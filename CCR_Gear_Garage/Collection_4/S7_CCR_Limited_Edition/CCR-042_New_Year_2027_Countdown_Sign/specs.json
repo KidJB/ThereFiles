@@ -1,0 +1,62 @@
+{
+ "key": "newyear",
+ "place": "wall",
+ "collision": 12,
+ "min": [
+  -0.66,
+  -0.085,
+  0.0
+ ],
+ "max": [
+  0.66,
+  0.0,
+  0.745
+ ],
+ "size": [
+  1.32,
+  0.09,
+  0.75
+ ],
+ "pixels": 73728,
+ "tris": [
+  314,
+  260,
+  114
+ ],
+ "verts": [
+  424,
+  378,
+  216
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 6,
+ "materials": [
+  {
+   "name": "NewYearBoard",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "NewYearLights",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "NewYearGlow",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 19.1,
+ "ok": true
+}

@@ -1,0 +1,55 @@
+{
+ "key": "surfboard",
+ "place": "floor",
+ "collision": 24,
+ "min": [
+  -0.45,
+  -0.302,
+  0.0
+ ],
+ "max": [
+  0.45,
+  0.3,
+  2.125
+ ],
+ "size": [
+  0.9,
+  0.6,
+  2.12
+ ],
+ "pixels": 98304,
+ "tris": [
+  472,
+  326,
+  140
+ ],
+ "verts": [
+  556,
+  464,
+  218
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 12,
+ "materials": [
+  {
+   "name": "Surfboard",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "SurfboardGlow",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 23.7,
+ "ok": true
+}

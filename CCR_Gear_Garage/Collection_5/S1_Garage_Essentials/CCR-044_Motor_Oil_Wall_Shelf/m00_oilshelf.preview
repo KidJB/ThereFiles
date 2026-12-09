@@ -1,0 +1,19 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_5\S1_Garage_Essentials\CCR-044_Motor_Oil_Wall_Shelf\m00_oilshelf.model</Model>
+  <Material>
+    <Name>OilShelf</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_5\S1_Garage_Essentials\CCR-044_Motor_Oil_Wall_Shelf\t00_oilshelf.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>OilLabels</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_5\S1_Garage_Essentials\CCR-044_Motor_Oil_Wall_Shelf\t01_oilshelf.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

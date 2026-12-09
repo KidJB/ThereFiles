@@ -1,0 +1,62 @@
+{
+ "key": "luckyshoe",
+ "place": "wall",
+ "collision": 12,
+ "min": [
+  -0.52,
+  -0.06,
+  0.0
+ ],
+ "max": [
+  0.52,
+  0.0,
+  1.04
+ ],
+ "size": [
+  1.04,
+  0.06,
+  1.04
+ ],
+ "pixels": 82176,
+ "tris": [
+  834,
+  402,
+  198
+ ],
+ "verts": [
+  1022,
+  542,
+  303
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 6,
+ "materials": [
+  {
+   "name": "LuckyShoe",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "LuckyNeon",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "LuckyHalo",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 35.8,
+ "ok": true
+}

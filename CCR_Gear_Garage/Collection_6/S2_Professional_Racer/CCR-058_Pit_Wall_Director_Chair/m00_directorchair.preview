@@ -1,0 +1,11 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_6\S2_Professional_Racer\CCR-058_Pit_Wall_Director_Chair\m00_directorchair.model</Model>
+  <Material>
+    <Name>DirectorChair</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_6\S2_Professional_Racer\CCR-058_Pit_Wall_Director_Chair\t00_directorchair.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

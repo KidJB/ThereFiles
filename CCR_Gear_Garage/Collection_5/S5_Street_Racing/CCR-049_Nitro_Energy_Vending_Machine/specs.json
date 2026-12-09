@@ -1,0 +1,55 @@
+{
+ "key": "vending",
+ "place": "floor",
+ "collision": 24,
+ "min": [
+  -0.451,
+  -0.402,
+  0.0
+ ],
+ "max": [
+  0.451,
+  0.38,
+  2.208
+ ],
+ "size": [
+  0.9,
+  0.78,
+  2.21
+ ],
+ "pixels": 98304,
+ "tris": [
+  268,
+  200,
+  102
+ ],
+ "verts": [
+  461,
+  345,
+  161
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 12,
+ "materials": [
+  {
+   "name": "Vending",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "VendingGlow",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 17.8,
+ "ok": true
+}

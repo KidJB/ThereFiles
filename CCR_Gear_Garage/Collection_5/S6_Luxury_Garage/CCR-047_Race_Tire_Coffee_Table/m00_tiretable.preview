@@ -1,0 +1,20 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_5\S6_Luxury_Garage\CCR-047_Race_Tire_Coffee_Table\m00_tiretable.model</Model>
+  <Material>
+    <Name>TireTable</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_5\S6_Luxury_Garage\CCR-047_Race_Tire_Coffee_Table\t00_tiretable.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>TireGlass</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_5\S6_Luxury_Garage\CCR-047_Race_Tire_Coffee_Table\t01_tiretable.jpg</colormap>
+    <opacitymap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_5\S6_Luxury_Garage\CCR-047_Race_Tire_Coffee_Table\t01_tiretable_opacity.jpg</opacitymap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

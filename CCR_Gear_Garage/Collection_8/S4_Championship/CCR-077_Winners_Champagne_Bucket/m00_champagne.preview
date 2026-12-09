@@ -1,0 +1,11 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_8\S4_Championship\CCR-077_Winners_Champagne_Bucket\m00_champagne.model</Model>
+  <Material>
+    <Name>Champagne</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_8\S4_Championship\CCR-077_Winners_Champagne_Bucket\t00_champagne.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

@@ -1,0 +1,55 @@
+{
+ "key": "exhaustart",
+ "place": "wall",
+ "collision": 12,
+ "min": [
+  -0.55,
+  -0.165,
+  0.0
+ ],
+ "max": [
+  0.55,
+  0.0,
+  0.62
+ ],
+ "size": [
+  1.1,
+  0.16,
+  0.62
+ ],
+ "pixels": 66560,
+ "tris": [
+  784,
+  424,
+  198
+ ],
+ "verts": [
+  1212,
+  542,
+  302
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 6,
+ "materials": [
+  {
+   "name": "ExhaustArt",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "ExhaustHeat",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 38.6,
+ "ok": true
+}

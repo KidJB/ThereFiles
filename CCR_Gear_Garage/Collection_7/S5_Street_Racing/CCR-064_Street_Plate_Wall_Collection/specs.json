@@ -1,0 +1,48 @@
+{
+ "key": "platewall",
+ "place": "wall",
+ "collision": 12,
+ "min": [
+  -0.58,
+  -0.036,
+  0.0
+ ],
+ "max": [
+  0.58,
+  0.0,
+  0.62
+ ],
+ "size": [
+  1.16,
+  0.04,
+  0.62
+ ],
+ "pixels": 65536,
+ "tris": [
+  70,
+  70,
+  70
+ ],
+ "verts": [
+  140,
+  140,
+  140
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 6,
+ "materials": [
+  {
+   "name": "PlateWall",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 7.7,
+ "ok": true
+}

@@ -1,0 +1,48 @@
+{
+ "key": "pitcones",
+ "place": "floor",
+ "collision": 36,
+ "min": [
+  -0.43,
+  -0.59,
+  0.0
+ ],
+ "max": [
+  0.37,
+  0.17,
+  0.86
+ ],
+ "size": [
+  0.8,
+  0.76,
+  0.86
+ ],
+ "pixels": 65536,
+ "tris": [
+  474,
+  156,
+  104
+ ],
+ "verts": [
+  786,
+  255,
+  166
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 18,
+ "materials": [
+  {
+   "name": "PitCones",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 22.4,
+ "ok": true
+}

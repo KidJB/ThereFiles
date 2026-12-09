@@ -1,0 +1,55 @@
+{
+ "key": "djbooth",
+ "place": "floor",
+ "collision": 36,
+ "min": [
+  -1.2,
+  -0.302,
+  0.0
+ ],
+ "max": [
+  1.2,
+  0.322,
+  1.78
+ ],
+ "size": [
+  2.4,
+  0.62,
+  1.78
+ ],
+ "pixels": 98304,
+ "tris": [
+  482,
+  342,
+  204
+ ],
+ "verts": [
+  652,
+  476,
+  296
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 18,
+ "materials": [
+  {
+   "name": "DJBooth",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "DJBoothGlow",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 26.8,
+ "ok": true
+}

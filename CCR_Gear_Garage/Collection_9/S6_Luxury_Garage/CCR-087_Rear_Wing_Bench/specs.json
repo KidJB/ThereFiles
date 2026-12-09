@@ -1,0 +1,55 @@
+{
+ "key": "wingbench",
+ "place": "floor",
+ "collision": 24,
+ "min": [
+  -0.845,
+  -0.34,
+  0.0
+ ],
+ "max": [
+  0.845,
+  0.54,
+  1.02
+ ],
+ "size": [
+  1.69,
+  0.88,
+  1.02
+ ],
+ "pixels": 66048,
+ "tris": [
+  320,
+  224,
+  142
+ ],
+ "verts": [
+  504,
+  372,
+  240
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 12,
+ "materials": [
+  {
+   "name": "WingBench",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "WingBenchLED",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 20.7,
+ "ok": true
+}

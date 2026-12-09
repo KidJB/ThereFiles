@@ -1,0 +1,19 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_8\S2_Professional_Racer\CCR-080_Land_Speed_Streamliner\m00_streamliner.model</Model>
+  <Material>
+    <Name>Streamliner</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_8\S2_Professional_Racer\CCR-080_Land_Speed_Streamliner\t00_streamliner.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>StreamlinerGlow</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_8\S2_Professional_Racer\CCR-080_Land_Speed_Streamliner\t01_streamliner.png</colormap>
+    <lit>0</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

@@ -1,0 +1,55 @@
+{
+ "key": "smoker",
+ "place": "floor",
+ "collision": 24,
+ "min": [
+  -0.87,
+  -0.383,
+  0.0
+ ],
+ "max": [
+  0.952,
+  0.295,
+  1.8
+ ],
+ "size": [
+  1.82,
+  0.68,
+  1.8
+ ],
+ "pixels": 69632,
+ "tris": [
+  552,
+  364,
+  172
+ ],
+ "verts": [
+  838,
+  580,
+  310
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 12,
+ "materials": [
+  {
+   "name": "Smoker",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "SmokerGlow",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 32.0,
+ "ok": true
+}

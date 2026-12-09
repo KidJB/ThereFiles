@@ -239,6 +239,10 @@ def build(setdir, key):
             st["size"] = [round(c, 2) for c in (hi - lo)]
     st["pixels"] = tex_pixels(it.LAYOUT)
     ok &= st["pixels"] <= PIXEL_BUDGET
+    p2 = [t_["name"] for t_ in it.LAYOUT["tex"] if any(n & (n - 1) for n in t_["size"])]        # There pictures must be powers of two on both sides
+    if p2:
+        print("WARN not a power of two:", *p2)
+    ok &= not p2
     # root inside the model's box, as the Previewer wants; nothing under the floor or behind the wall
     ok &= all(st["min"][i] - 0.02 <= 0 <= st["max"][i] + 0.02 for i in (0, 1)) and -0.005 <= st["min"][2] <= 0.02
     if wall:

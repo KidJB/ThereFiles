@@ -1,0 +1,11 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_5\S2_Professional_Racer\CCR-046_Checkered_Flag_Stand\m00_flagstand.model</Model>
+  <Material>
+    <Name>FlagStand</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_5\S2_Professional_Racer\CCR-046_Checkered_Flag_Stand\t00_flagstand.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

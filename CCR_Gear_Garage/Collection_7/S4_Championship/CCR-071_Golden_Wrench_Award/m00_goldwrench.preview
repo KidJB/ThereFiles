@@ -1,0 +1,19 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_7\S4_Championship\CCR-071_Golden_Wrench_Award\m00_goldwrench.model</Model>
+  <Material>
+    <Name>GoldWrench</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_7\S4_Championship\CCR-071_Golden_Wrench_Award\t00_goldwrench.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>GoldWrenchHalo</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_7\S4_Championship\CCR-071_Golden_Wrench_Award\t01_goldwrench.png</colormap>
+    <lit>0</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>5</drawmode>
+  </Material>
+</Preview>

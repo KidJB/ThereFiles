@@ -1,0 +1,19 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_9\S5_Street_Racing\CCR-089_Pit_DJ_Booth\m00_djbooth.model</Model>
+  <Material>
+    <Name>DJBooth</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_9\S5_Street_Racing\CCR-089_Pit_DJ_Booth\t00_djbooth.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>DJBoothGlow</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_9\S5_Street_Racing\CCR-089_Pit_DJ_Booth\t01_djbooth.png</colormap>
+    <lit>0</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

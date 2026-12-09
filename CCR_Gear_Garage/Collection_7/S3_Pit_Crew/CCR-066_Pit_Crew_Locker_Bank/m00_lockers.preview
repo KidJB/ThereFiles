@@ -1,0 +1,11 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_7\S3_Pit_Crew\CCR-066_Pit_Crew_Locker_Bank\m00_lockers.model</Model>
+  <Material>
+    <Name>Lockers</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_7\S3_Pit_Crew\CCR-066_Pit_Crew_Locker_Bank\t00_lockers.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>
