@@ -1,0 +1,28 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_3\S4_Championship\CCR-029_Hall_Of_Fame_Trophy_Cabinet\m00_trophycase.model</Model>
+  <Material>
+    <Name>TrophyCase</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_3\S4_Championship\CCR-029_Hall_Of_Fame_Trophy_Cabinet\t00_trophycase.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>TrophyGlow</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_3\S4_Championship\CCR-029_Hall_Of_Fame_Trophy_Cabinet\t01_trophycase.png</colormap>
+    <lit>0</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>TrophyGlass</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_3\S4_Championship\CCR-029_Hall_Of_Fame_Trophy_Cabinet\t02_trophycase.jpg</colormap>
+    <opacitymap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_3\S4_Championship\CCR-029_Hall_Of_Fame_Trophy_Cabinet\t02_trophycase_opacity.jpg</opacitymap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

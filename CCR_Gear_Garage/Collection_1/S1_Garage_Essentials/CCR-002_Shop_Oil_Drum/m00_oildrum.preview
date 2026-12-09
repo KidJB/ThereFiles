@@ -1,0 +1,11 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_1\S1_Garage_Essentials\CCR-002_Shop_Oil_Drum\m00_oildrum.model</Model>
+  <Material>
+    <Name>OilDrum</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_1\S1_Garage_Essentials\CCR-002_Shop_Oil_Drum\t00_oildrum.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

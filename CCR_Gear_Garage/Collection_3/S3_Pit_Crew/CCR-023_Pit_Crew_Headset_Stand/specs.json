@@ -1,0 +1,48 @@
+{
+ "key": "headset",
+ "place": "table",
+ "collision": 40,
+ "min": [
+  -0.152,
+  -0.183,
+  0.0
+ ],
+ "max": [
+  0.152,
+  0.127,
+  0.359
+ ],
+ "size": [
+  0.3,
+  0.31,
+  0.36
+ ],
+ "pixels": 32768,
+ "tris": [
+  680,
+  334,
+  122
+ ],
+ "verts": [
+  783,
+  472,
+  196
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 16,
+ "materials": [
+  {
+   "name": "Headset",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 27.9,
+ "ok": true
+}

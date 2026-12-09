@@ -1,0 +1,11 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_2\S4_Championship\CCR-016_Podium_Medal_Display\m00_podium.model</Model>
+  <Material>
+    <Name>Podium</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_2\S4_Championship\CCR-016_Podium_Medal_Display\t00_podium.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

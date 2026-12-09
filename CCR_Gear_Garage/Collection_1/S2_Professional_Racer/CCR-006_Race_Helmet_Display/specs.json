@@ -1,0 +1,62 @@
+{
+ "key": "racehelmet",
+ "place": "table",
+ "collision": 60,
+ "min": [
+  -0.229,
+  -0.265,
+  0.0
+ ],
+ "max": [
+  0.229,
+  0.313,
+  0.717
+ ],
+ "size": [
+  0.46,
+  0.58,
+  0.72
+ ],
+ "pixels": 82432,
+ "tris": [
+  846,
+  394,
+  126
+ ],
+ "verts": [
+  840,
+  451,
+  166
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 34,
+ "materials": [
+  {
+   "name": "RaceHelmet",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "RaceHelmetVisor",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "RaceHelmetGlow",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 29.6,
+ "ok": true
+}

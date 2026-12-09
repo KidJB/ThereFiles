@@ -1,0 +1,11 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_4\S3_Pit_Crew\CCR-036_Pit_Fire_Extinguisher_Station\m00_extinguisher.model</Model>
+  <Material>
+    <Name>PitExtinguisher</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_4\S3_Pit_Crew\CCR-036_Pit_Fire_Extinguisher_Station\t00_extinguisher.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

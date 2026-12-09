@@ -1,0 +1,55 @@
+{
+ "key": "lapboard",
+ "place": "floor",
+ "collision": 68,
+ "min": [
+  -0.32,
+  -0.252,
+  0.0
+ ],
+ "max": [
+  0.32,
+  0.252,
+  1.787
+ ],
+ "size": [
+  0.64,
+  0.5,
+  1.79
+ ],
+ "pixels": 73728,
+ "tris": [
+  563,
+  214,
+  56
+ ],
+ "verts": [
+  832,
+  334,
+  84
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 26,
+ "materials": [
+  {
+   "name": "LapBoard",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "LapBoardBase",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 23.7,
+ "ok": true
+}

@@ -1,0 +1,55 @@
+{
+ "key": "cardoor",
+ "place": "wall",
+ "collision": 12,
+ "min": [
+  -0.48,
+  -0.086,
+  0.0
+ ],
+ "max": [
+  0.48,
+  0.0,
+  0.66
+ ],
+ "size": [
+  0.96,
+  0.09,
+  0.66
+ ],
+ "pixels": 73728,
+ "tris": [
+  226,
+  122,
+  74
+ ],
+ "verts": [
+  286,
+  206,
+  128
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 6,
+ "materials": [
+  {
+   "name": "RaceDoor",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "RaceDoorNet",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 11.8,
+ "ok": true
+}

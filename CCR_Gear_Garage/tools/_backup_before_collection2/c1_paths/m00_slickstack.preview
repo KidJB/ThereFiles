@@ -1,0 +1,19 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collections\S3_Pit_Crew\CCR-003_Race_Slick_Stack\m00_slickstack.model</Model>
+  <Material>
+    <Name>SlickStack</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collections\S3_Pit_Crew\CCR-003_Race_Slick_Stack\t00_slickstack.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>SlickSpokes</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collections\S3_Pit_Crew\CCR-003_Race_Slick_Stack\t01_slickstack.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>4</drawmode>
+  </Material>
+</Preview>

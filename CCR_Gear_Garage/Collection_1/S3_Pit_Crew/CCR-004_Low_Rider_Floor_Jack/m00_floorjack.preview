@@ -1,0 +1,11 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_1\S3_Pit_Crew\CCR-004_Low_Rider_Floor_Jack\m00_floorjack.model</Model>
+  <Material>
+    <Name>FloorJack</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_1\S3_Pit_Crew\CCR-004_Low_Rider_Floor_Jack\t00_floorjack.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

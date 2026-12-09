@@ -1,0 +1,11 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_4\S3_Pit_Crew\CCR-034_Pit_Lane_Cooler\m00_pitcooler.model</Model>
+  <Material>
+    <Name>PitCooler</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_4\S3_Pit_Crew\CCR-034_Pit_Lane_Cooler\t00_pitcooler.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

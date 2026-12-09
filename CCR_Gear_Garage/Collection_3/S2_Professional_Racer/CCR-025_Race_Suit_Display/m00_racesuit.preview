@@ -1,0 +1,11 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_3\S2_Professional_Racer\CCR-025_Race_Suit_Display\m00_racesuit.model</Model>
+  <Material>
+    <Name>RaceSuit</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_3\S2_Professional_Racer\CCR-025_Race_Suit_Display\t00_racesuit.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

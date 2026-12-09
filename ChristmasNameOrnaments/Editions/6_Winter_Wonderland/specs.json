@@ -1,0 +1,104 @@
+{
+ "key": "winter",
+ "edition": "winter",
+ "scale": 1.0,
+ "parts": {
+  "body": 220,
+  "trim": 504,
+  "name": 160,
+  "spark": 16
+ },
+ "min": [
+  -0.99,
+  -0.99,
+  -1.545
+ ],
+ "max": [
+  0.99,
+  0.99,
+  2.01
+ ],
+ "size": [
+  1.98,
+  1.98,
+  3.55
+ ],
+ "tris": [
+  900,
+  412,
+  214
+ ],
+ "verts": [
+  913,
+  449,
+  244
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 25,
+ "pictures": {
+  "t00_winter.png": [
+   128,
+   256
+  ],
+  "t01_winter.png": [
+   128,
+   128
+  ],
+  "t02_winter.png": [
+   512,
+   128
+  ],
+  "t03_winter.png": [
+   256,
+   32
+  ],
+  "t04_winter.png": [
+   128,
+   64
+  ]
+ },
+ "pixels": 131072,
+ "kb": 39.7,
+ "animated": 3,
+ "materials": [
+  {
+   "name": "Body",
+   "lit": false,
+   "two_sided": false,
+   "maps": [
+    "color",
+    "lighting/detail"
+   ]
+  },
+  {
+   "name": "Trim",
+   "lit": false,
+   "two_sided": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "Name",
+   "lit": false,
+   "two_sided": false,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "Sparkle",
+   "lit": false,
+   "two_sided": true,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "problems": [],
+ "ok": true
+}

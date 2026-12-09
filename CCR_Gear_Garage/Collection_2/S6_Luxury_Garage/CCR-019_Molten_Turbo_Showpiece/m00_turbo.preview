@@ -1,0 +1,19 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_2\S6_Luxury_Garage\CCR-019_Molten_Turbo_Showpiece\m00_turbo.model</Model>
+  <Material>
+    <Name>Turbo</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_2\S6_Luxury_Garage\CCR-019_Molten_Turbo_Showpiece\t00_turbo.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>TurboGlow</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_2\S6_Luxury_Garage\CCR-019_Molten_Turbo_Showpiece\t01_turbo.png</colormap>
+    <lit>0</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

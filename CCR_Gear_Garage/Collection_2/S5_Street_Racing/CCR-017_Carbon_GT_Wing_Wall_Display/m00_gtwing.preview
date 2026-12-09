@@ -1,0 +1,27 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_2\S5_Street_Racing\CCR-017_Carbon_GT_Wing_Wall_Display\m00_gtwing.model</Model>
+  <Material>
+    <Name>GTWing</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_2\S5_Street_Racing\CCR-017_Carbon_GT_Wing_Wall_Display\t00_gtwing.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>GTWingPlates</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_2\S5_Street_Racing\CCR-017_Carbon_GT_Wing_Wall_Display\t01_gtwing.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>GTWingHalo</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_2\S5_Street_Racing\CCR-017_Carbon_GT_Wing_Wall_Display\t02_gtwing.png</colormap>
+    <lit>0</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>5</drawmode>
+  </Material>
+</Preview>

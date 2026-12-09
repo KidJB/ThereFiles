@@ -1,0 +1,11 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_3\S1_Garage_Essentials\CCR-021_Mechanic_Creeper\m00_creeper.model</Model>
+  <Material>
+    <Name>Creeper</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_3\S1_Garage_Essentials\CCR-021_Mechanic_Creeper\t00_creeper.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

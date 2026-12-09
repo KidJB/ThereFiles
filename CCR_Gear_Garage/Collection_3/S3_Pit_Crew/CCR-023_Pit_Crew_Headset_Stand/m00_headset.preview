@@ -1,0 +1,11 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_3\S3_Pit_Crew\CCR-023_Pit_Crew_Headset_Stand\m00_headset.model</Model>
+  <Material>
+    <Name>Headset</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_3\S3_Pit_Crew\CCR-023_Pit_Crew_Headset_Stand\t00_headset.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

@@ -1,0 +1,55 @@
+{
+ "key": "boombox",
+ "place": "table",
+ "collision": 12,
+ "min": [
+  -0.25,
+  -0.082,
+  0.0
+ ],
+ "max": [
+  0.308,
+  0.078,
+  0.524
+ ],
+ "size": [
+  0.56,
+  0.16,
+  0.52
+ ],
+ "pixels": 34816,
+ "tris": [
+  288,
+  246,
+  80
+ ],
+ "verts": [
+  448,
+  419,
+  108
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 6,
+ "materials": [
+  {
+   "name": "Boombox",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "BoomboxGlow",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 18.1,
+ "ok": true
+}

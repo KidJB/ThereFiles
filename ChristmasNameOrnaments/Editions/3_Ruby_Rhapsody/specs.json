@@ -1,0 +1,104 @@
+{
+ "key": "ruby",
+ "edition": "ruby",
+ "scale": 1.0,
+ "parts": {
+  "body": 260,
+  "trim": 414,
+  "name": 160,
+  "spark": 16
+ },
+ "min": [
+  -0.99,
+  -1.01,
+  -1.53
+ ],
+ "max": [
+  1.052,
+  0.993,
+  2.188
+ ],
+ "size": [
+  2.04,
+  2.0,
+  3.72
+ ],
+ "tris": [
+  850,
+  390,
+  209
+ ],
+ "verts": [
+  790,
+  415,
+  242
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 25,
+ "pictures": {
+  "t00_ruby.png": [
+   128,
+   256
+  ],
+  "t01_ruby.png": [
+   128,
+   128
+  ],
+  "t02_ruby.png": [
+   512,
+   128
+  ],
+  "t03_ruby.png": [
+   256,
+   32
+  ],
+  "t04_ruby.png": [
+   128,
+   64
+  ]
+ },
+ "pixels": 131072,
+ "kb": 36.1,
+ "animated": 3,
+ "materials": [
+  {
+   "name": "Body",
+   "lit": false,
+   "two_sided": false,
+   "maps": [
+    "color",
+    "lighting/detail"
+   ]
+  },
+  {
+   "name": "Trim",
+   "lit": false,
+   "two_sided": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "Name",
+   "lit": false,
+   "two_sided": false,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "Sparkle",
+   "lit": false,
+   "two_sided": true,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "problems": [],
+ "ok": true
+}

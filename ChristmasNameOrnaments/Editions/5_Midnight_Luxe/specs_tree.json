@@ -1,0 +1,104 @@
+{
+ "key": "midnight_tree",
+ "edition": "midnight",
+ "scale": 0.36,
+ "parts": {
+  "body": 260,
+  "trim": 456,
+  "name": 160,
+  "spark": 16
+ },
+ "min": [
+  -0.393,
+  -0.356,
+  -0.576
+ ],
+ "max": [
+  0.363,
+  0.356,
+  0.819
+ ],
+ "size": [
+  0.76,
+  0.71,
+  1.39
+ ],
+ "tris": [
+  892,
+  388,
+  216
+ ],
+ "verts": [
+  815,
+  403,
+  256
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 25,
+ "pictures": {
+  "t00_midnight.png": [
+   128,
+   256
+  ],
+  "t01_midnight.png": [
+   128,
+   128
+  ],
+  "t02_midnight.png": [
+   512,
+   128
+  ],
+  "t03_midnight.png": [
+   256,
+   32
+  ],
+  "t04_midnight.png": [
+   128,
+   64
+  ]
+ },
+ "pixels": 131072,
+ "kb": 36.9,
+ "animated": 3,
+ "materials": [
+  {
+   "name": "Body",
+   "lit": false,
+   "two_sided": false,
+   "maps": [
+    "color",
+    "lighting/detail"
+   ]
+  },
+  {
+   "name": "Trim",
+   "lit": false,
+   "two_sided": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "Name",
+   "lit": false,
+   "two_sided": false,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "Sparkle",
+   "lit": false,
+   "two_sided": true,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "problems": [],
+ "ok": true
+}

@@ -1,0 +1,55 @@
+{
+ "key": "turbo",
+ "place": "floor",
+ "collision": 24,
+ "min": [
+  -0.44,
+  -0.32,
+  0.0
+ ],
+ "max": [
+  0.44,
+  0.32,
+  0.806
+ ],
+ "size": [
+  0.88,
+  0.64,
+  0.81
+ ],
+ "pixels": 98304,
+ "tris": [
+  846,
+  438,
+  214
+ ],
+ "verts": [
+  1228,
+  599,
+  376
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 12,
+ "materials": [
+  {
+   "name": "Turbo",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "TurboGlow",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 40.8,
+ "ok": true
+}

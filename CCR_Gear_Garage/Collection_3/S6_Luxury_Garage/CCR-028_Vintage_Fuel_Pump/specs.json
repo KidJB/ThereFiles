@@ -1,0 +1,55 @@
+{
+ "key": "fuelpump",
+ "place": "floor",
+ "collision": 36,
+ "min": [
+  -0.29,
+  -0.23,
+  0.0
+ ],
+ "max": [
+  0.329,
+  0.23,
+  1.79
+ ],
+ "size": [
+  0.62,
+  0.46,
+  1.79
+ ],
+ "pixels": 40960,
+ "tris": [
+  516,
+  190,
+  132
+ ],
+ "verts": [
+  699,
+  290,
+  226
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 18,
+ "materials": [
+  {
+   "name": "FuelPump",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "PumpGlow",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 23.0,
+ "ok": true
+}

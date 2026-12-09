@@ -1,0 +1,48 @@
+{
+ "key": "oildrum",
+ "place": "floor",
+ "collision": 40,
+ "min": [
+  -0.403,
+  -0.351,
+  0.0
+ ],
+ "max": [
+  0.389,
+  0.351,
+  1.555
+ ],
+ "size": [
+  0.79,
+  0.7,
+  1.55
+ ],
+ "pixels": 65536,
+ "tris": [
+  886,
+  373,
+  68
+ ],
+ "verts": [
+  951,
+  482,
+  116
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 16,
+ "materials": [
+  {
+   "name": "OilDrum",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 30.6,
+ "ok": true
+}

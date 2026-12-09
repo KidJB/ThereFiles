@@ -1,0 +1,48 @@
+{
+ "key": "bucketseat",
+ "place": "floor",
+ "collision": 24,
+ "min": [
+  -0.32,
+  -0.5,
+  0.0
+ ],
+ "max": [
+  0.32,
+  0.3,
+  0.954
+ ],
+ "size": [
+  0.64,
+  0.8,
+  0.95
+ ],
+ "pixels": 65536,
+ "tris": [
+  536,
+  324,
+  186
+ ],
+ "verts": [
+  597,
+  425,
+  260
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 12,
+ "materials": [
+  {
+   "name": "BucketSeat",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 24.7,
+ "ok": true
+}

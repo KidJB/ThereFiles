@@ -1,0 +1,55 @@
+{
+ "key": "v8engine",
+ "place": "floor",
+ "collision": 48,
+ "min": [
+  -0.512,
+  -0.406,
+  0.0
+ ],
+ "max": [
+  0.512,
+  0.388,
+  1.262
+ ],
+ "size": [
+  1.02,
+  0.79,
+  1.26
+ ],
+ "pixels": 81920,
+ "tris": [
+  893,
+  410,
+  225
+ ],
+ "verts": [
+  1173,
+  626,
+  387
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 24,
+ "materials": [
+  {
+   "name": "ShowV8",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "ShowV8Stand",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 41.5,
+ "ok": true
+}

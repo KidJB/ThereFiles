@@ -1,0 +1,19 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_2\S6_Luxury_Garage\CCR-018_Turbo_Racer_Arcade_Cabinet\m00_arcade.model</Model>
+  <Material>
+    <Name>Arcade</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_2\S6_Luxury_Garage\CCR-018_Turbo_Racer_Arcade_Cabinet\t00_arcade.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>ArcadeGlow</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_2\S6_Luxury_Garage\CCR-018_Turbo_Racer_Arcade_Cabinet\t01_arcade.png</colormap>
+    <lit>0</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

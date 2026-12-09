@@ -1,0 +1,19 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_3\S5_Street_Racing\CCR-022_Street_Racer_Boombox\m00_boombox.model</Model>
+  <Material>
+    <Name>Boombox</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_3\S5_Street_Racing\CCR-022_Street_Racer_Boombox\t00_boombox.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>BoomboxGlow</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_3\S5_Street_Racing\CCR-022_Street_Racer_Boombox\t01_boombox.png</colormap>
+    <lit>0</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

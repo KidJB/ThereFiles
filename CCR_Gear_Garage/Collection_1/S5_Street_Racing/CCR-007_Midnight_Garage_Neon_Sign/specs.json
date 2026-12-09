@@ -1,0 +1,55 @@
+{
+ "key": "neonsign",
+ "place": "wall",
+ "collision": 24,
+ "min": [
+  -0.992,
+  -0.122,
+  0.0
+ ],
+ "max": [
+  0.992,
+  0.0,
+  1.482
+ ],
+ "size": [
+  1.98,
+  0.12,
+  1.48
+ ],
+ "pixels": 81920,
+ "tris": [
+  878,
+  336,
+  224
+ ],
+ "verts": [
+  1190,
+  480,
+  341
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 12,
+ "materials": [
+  {
+   "name": "NeonGlow",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "NeonMetal",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 37.6,
+ "ok": true
+}

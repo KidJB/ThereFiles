@@ -1,0 +1,63 @@
+{
+ "key": "trophycase",
+ "place": "floor",
+ "collision": 12,
+ "min": [
+  -0.47,
+  -0.23,
+  0.0
+ ],
+ "max": [
+  0.47,
+  0.23,
+  1.985
+ ],
+ "size": [
+  0.94,
+  0.46,
+  1.99
+ ],
+ "pixels": 81920,
+ "tris": [
+  799,
+  416,
+  174
+ ],
+ "verts": [
+  1239,
+  693,
+  299
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 6,
+ "materials": [
+  {
+   "name": "TrophyCase",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "TrophyGlow",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "TrophyGlass",
+   "lit": true,
+   "maps": [
+    "color",
+    "opacity"
+   ]
+  }
+ ],
+ "kb": 41.4,
+ "ok": true
+}

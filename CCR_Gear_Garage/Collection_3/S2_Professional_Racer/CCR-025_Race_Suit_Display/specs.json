@@ -1,0 +1,48 @@
+{
+ "key": "racesuit",
+ "place": "floor",
+ "collision": 52,
+ "min": [
+  -0.31,
+  -0.31,
+  0.0
+ ],
+ "max": [
+  0.31,
+  0.31,
+  1.565
+ ],
+ "size": [
+  0.62,
+  0.62,
+  1.57
+ ],
+ "pixels": 65536,
+ "tris": [
+  774,
+  404,
+  202
+ ],
+ "verts": [
+  745,
+  523,
+  334
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 22,
+ "materials": [
+  {
+   "name": "RaceSuit",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 31.8,
+ "ok": true
+}

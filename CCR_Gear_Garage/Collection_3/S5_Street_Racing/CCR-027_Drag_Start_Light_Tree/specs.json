@@ -1,0 +1,55 @@
+{
+ "key": "lighttree",
+ "place": "floor",
+ "collision": 36,
+ "min": [
+  -0.3,
+  -0.25,
+  0.0
+ ],
+ "max": [
+  0.3,
+  0.25,
+  2.11
+ ],
+ "size": [
+  0.6,
+  0.5,
+  2.11
+ ],
+ "pixels": 40960,
+ "tris": [
+  590,
+  310,
+  90
+ ],
+ "verts": [
+  767,
+  584,
+  180
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 18,
+ "materials": [
+  {
+   "name": "LightTree",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "TreeGlow",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 28.5,
+ "ok": true
+}

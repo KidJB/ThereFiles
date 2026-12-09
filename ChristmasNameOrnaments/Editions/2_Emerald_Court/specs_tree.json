@@ -1,0 +1,104 @@
+{
+ "key": "emerald_tree",
+ "edition": "emerald",
+ "scale": 0.36,
+ "parts": {
+  "body": 240,
+  "trim": 474,
+  "name": 160,
+  "spark": 16
+ },
+ "min": [
+  -0.359,
+  -0.359,
+  -0.544
+ ],
+ "max": [
+  0.369,
+  0.397,
+  0.719
+ ],
+ "size": [
+  0.73,
+  0.76,
+  1.26
+ ],
+ "tris": [
+  890,
+  440,
+  201
+ ],
+ "verts": [
+  1200,
+  646,
+  333
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 25,
+ "pictures": {
+  "t00_emerald.png": [
+   256,
+   128
+  ],
+  "t01_emerald.png": [
+   128,
+   128
+  ],
+  "t02_emerald.png": [
+   512,
+   128
+  ],
+  "t03_emerald.png": [
+   256,
+   32
+  ],
+  "t04_emerald.png": [
+   128,
+   64
+  ]
+ },
+ "pixels": 131072,
+ "kb": 51.5,
+ "animated": 3,
+ "materials": [
+  {
+   "name": "Body",
+   "lit": false,
+   "two_sided": false,
+   "maps": [
+    "color",
+    "lighting/detail"
+   ]
+  },
+  {
+   "name": "Trim",
+   "lit": false,
+   "two_sided": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "Name",
+   "lit": false,
+   "two_sided": false,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "Sparkle",
+   "lit": false,
+   "two_sided": true,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "problems": [],
+ "ok": true
+}

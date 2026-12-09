@@ -1,0 +1,48 @@
+{
+ "key": "creeper",
+ "place": "floor",
+ "collision": 12,
+ "min": [
+  -0.51,
+  -0.22,
+  0.0
+ ],
+ "max": [
+  0.51,
+  0.22,
+  0.142
+ ],
+ "size": [
+  1.02,
+  0.44,
+  0.14
+ ],
+ "pixels": 32768,
+ "tris": [
+  581,
+  346,
+  142
+ ],
+ "verts": [
+  749,
+  550,
+  234
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 6,
+ "materials": [
+  {
+   "name": "Creeper",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 28.7,
+ "ok": true
+}

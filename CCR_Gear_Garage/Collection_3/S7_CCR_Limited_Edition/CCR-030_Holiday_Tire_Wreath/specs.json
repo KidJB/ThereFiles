@@ -1,0 +1,62 @@
+{
+ "key": "tirewreath",
+ "place": "wall",
+ "collision": 12,
+ "min": [
+  -0.402,
+  -0.282,
+  0.0
+ ],
+ "max": [
+  0.412,
+  0.0,
+  1.077
+ ],
+ "size": [
+  0.81,
+  0.28,
+  1.08
+ ],
+ "pixels": 77824,
+ "tris": [
+  830,
+  434,
+  198
+ ],
+ "verts": [
+  1115,
+  605,
+  245
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 6,
+ "materials": [
+  {
+   "name": "TireWreath",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "WreathPine",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "WreathLights",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 37.3,
+ "ok": true
+}

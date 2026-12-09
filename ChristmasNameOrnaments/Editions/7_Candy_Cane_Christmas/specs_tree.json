@@ -1,0 +1,104 @@
+{
+ "key": "candycane_tree",
+ "edition": "candycane",
+ "scale": 0.36,
+ "parts": {
+  "body": 234,
+  "trim": 476,
+  "name": 160,
+  "spark": 12
+ },
+ "min": [
+  -0.356,
+  -0.356,
+  -0.477
+ ],
+ "max": [
+  0.356,
+  0.394,
+  0.701
+ ],
+ "size": [
+  0.71,
+  0.75,
+  1.18
+ ],
+ "tris": [
+  882,
+  394,
+  210
+ ],
+ "verts": [
+  736,
+  387,
+  233
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 26,
+ "pictures": {
+  "t00_candycane.png": [
+   128,
+   256
+  ],
+  "t01_candycane.png": [
+   128,
+   128
+  ],
+  "t02_candycane.png": [
+   512,
+   128
+  ],
+  "t03_candycane.png": [
+   256,
+   32
+  ],
+  "t04_candycane.png": [
+   128,
+   64
+  ]
+ },
+ "pixels": 131072,
+ "kb": 34.6,
+ "animated": 3,
+ "materials": [
+  {
+   "name": "Body",
+   "lit": false,
+   "two_sided": false,
+   "maps": [
+    "color",
+    "lighting/detail"
+   ]
+  },
+  {
+   "name": "Trim",
+   "lit": false,
+   "two_sided": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "Name",
+   "lit": false,
+   "two_sided": false,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "Sparkle",
+   "lit": false,
+   "two_sided": true,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "problems": [],
+ "ok": true
+}

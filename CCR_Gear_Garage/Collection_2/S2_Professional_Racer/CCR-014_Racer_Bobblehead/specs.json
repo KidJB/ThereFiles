@@ -1,0 +1,48 @@
+{
+ "key": "bobblehead",
+ "place": "table",
+ "collision": 64,
+ "min": [
+  -0.128,
+  -0.137,
+  0.0
+ ],
+ "max": [
+  0.214,
+  0.13,
+  0.519
+ ],
+ "size": [
+  0.34,
+  0.27,
+  0.52
+ ],
+ "pixels": 65536,
+ "tris": [
+  852,
+  450,
+  216
+ ],
+ "verts": [
+  766,
+  530,
+  330
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 28,
+ "materials": [
+  {
+   "name": "Bobblehead",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 32.9,
+ "ok": true
+}

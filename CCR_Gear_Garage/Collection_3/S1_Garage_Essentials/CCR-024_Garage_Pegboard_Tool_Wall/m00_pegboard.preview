@@ -1,0 +1,11 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_3\S1_Garage_Essentials\CCR-024_Garage_Pegboard_Tool_Wall\m00_pegboard.model</Model>
+  <Material>
+    <Name>Pegboard</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_3\S1_Garage_Essentials\CCR-024_Garage_Pegboard_Tool_Wall\t00_pegboard.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

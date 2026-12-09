@@ -1,0 +1,48 @@
+{
+ "key": "revclock",
+ "place": "wall",
+ "collision": 24,
+ "min": [
+  -0.325,
+  -0.109,
+  0.0
+ ],
+ "max": [
+  0.325,
+  0.0,
+  0.694
+ ],
+ "size": [
+  0.65,
+  0.11,
+  0.69
+ ],
+ "pixels": 65536,
+ "tris": [
+  528,
+  238,
+  102
+ ],
+ "verts": [
+  484,
+  270,
+  122
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 12,
+ "materials": [
+  {
+   "name": "RevClock",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 17.7,
+ "ok": true
+}

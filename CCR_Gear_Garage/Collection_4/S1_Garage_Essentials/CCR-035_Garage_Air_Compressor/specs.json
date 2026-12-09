@@ -1,0 +1,48 @@
+{
+ "key": "compressor",
+ "place": "floor",
+ "collision": 24,
+ "min": [
+  -0.383,
+  -0.225,
+  0.0
+ ],
+ "max": [
+  0.532,
+  0.225,
+  0.65
+ ],
+ "size": [
+  0.91,
+  0.45,
+  0.65
+ ],
+ "pixels": 65536,
+ "tris": [
+  860,
+  438,
+  211
+ ],
+ "verts": [
+  1013,
+  601,
+  297
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 12,
+ "materials": [
+  {
+   "name": "Compressor",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 36.9,
+ "ok": true
+}

@@ -1,0 +1,62 @@
+{
+ "key": "xcrceremony",
+ "place": "floor",
+ "collision": 24,
+ "min": [
+  -1.035,
+  -0.608,
+  0.0
+ ],
+ "max": [
+  1.035,
+  0.608,
+  2.925
+ ],
+ "size": [
+  2.07,
+  1.22,
+  2.92
+ ],
+ "pixels": 90112,
+ "tris": [
+  724,
+  412,
+  196
+ ],
+ "verts": [
+  836,
+  542,
+  278
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 12,
+ "materials": [
+  {
+   "name": "XCRCeremony",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "XCRCeremonyFire",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "XCRCeremonyEmblem",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 31.8,
+ "ok": true
+}

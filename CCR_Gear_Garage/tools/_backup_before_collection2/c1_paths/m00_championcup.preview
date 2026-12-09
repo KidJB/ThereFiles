@@ -1,0 +1,19 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collections\S4_Championship\CCR-009_Grand_Champion_Cup\m00_championcup.model</Model>
+  <Material>
+    <Name>ChampionCup</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collections\S4_Championship\CCR-009_Grand_Champion_Cup\t00_championcup.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>ChampionCupPlinth</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collections\S4_Championship\CCR-009_Grand_Champion_Cup\t01_championcup.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

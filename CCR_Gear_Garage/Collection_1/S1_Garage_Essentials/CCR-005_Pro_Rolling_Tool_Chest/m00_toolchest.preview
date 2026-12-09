@@ -1,0 +1,19 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_1\S1_Garage_Essentials\CCR-005_Pro_Rolling_Tool_Chest\m00_toolchest.model</Model>
+  <Material>
+    <Name>ToolChest</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_1\S1_Garage_Essentials\CCR-005_Pro_Rolling_Tool_Chest\t00_toolchest.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>ToolChestLid</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_1\S1_Garage_Essentials\CCR-005_Pro_Rolling_Tool_Chest\t01_toolchest.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

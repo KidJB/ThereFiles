@@ -1,0 +1,55 @@
+{
+ "key": "championcup",
+ "place": "floor",
+ "collision": 98,
+ "min": [
+  -0.434,
+  -0.305,
+  0.0
+ ],
+ "max": [
+  0.434,
+  0.305,
+  1.26
+ ],
+ "size": [
+  0.87,
+  0.61,
+  1.26
+ ],
+ "pixels": 81920,
+ "tris": [
+  866,
+  433,
+  222
+ ],
+ "verts": [
+  1104,
+  718,
+  379
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 47,
+ "materials": [
+  {
+   "name": "ChampionCup",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "ChampionCupPlinth",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 42.3,
+ "ok": true
+}

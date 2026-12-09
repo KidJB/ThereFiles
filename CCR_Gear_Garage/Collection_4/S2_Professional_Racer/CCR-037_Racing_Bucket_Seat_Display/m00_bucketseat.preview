@@ -1,0 +1,11 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_4\S2_Professional_Racer\CCR-037_Racing_Bucket_Seat_Display\m00_bucketseat.model</Model>
+  <Material>
+    <Name>BucketSeat</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_4\S2_Professional_Racer\CCR-037_Racing_Bucket_Seat_Display\t00_bucketseat.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

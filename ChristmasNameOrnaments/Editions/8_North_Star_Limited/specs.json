@@ -1,0 +1,104 @@
+{
+ "key": "northstar",
+ "edition": "northstar",
+ "scale": 1.0,
+ "parts": {
+  "body": 64,
+  "trim": 614,
+  "name": 160,
+  "spark": 26
+ },
+ "min": [
+  -1.057,
+  -1.057,
+  -1.96
+ ],
+ "max": [
+  1.057,
+  1.057,
+  2.294
+ ],
+ "size": [
+  2.11,
+  2.11,
+  4.25
+ ],
+ "tris": [
+  864,
+  415,
+  197
+ ],
+ "verts": [
+  1126,
+  561,
+  379
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 25,
+ "pictures": {
+  "t00_northstar.png": [
+   128,
+   256
+  ],
+  "t01_northstar.png": [
+   128,
+   128
+  ],
+  "t02_northstar.png": [
+   512,
+   128
+  ],
+  "t03_northstar.png": [
+   256,
+   32
+  ],
+  "t04_northstar.png": [
+   128,
+   64
+  ]
+ },
+ "pixels": 131072,
+ "kb": 48.9,
+ "animated": 3,
+ "materials": [
+  {
+   "name": "Body",
+   "lit": false,
+   "two_sided": false,
+   "maps": [
+    "color",
+    "lighting/detail"
+   ]
+  },
+  {
+   "name": "Trim",
+   "lit": false,
+   "two_sided": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "Name",
+   "lit": false,
+   "two_sided": false,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "Sparkle",
+   "lit": false,
+   "two_sided": true,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "problems": [],
+ "ok": true
+}

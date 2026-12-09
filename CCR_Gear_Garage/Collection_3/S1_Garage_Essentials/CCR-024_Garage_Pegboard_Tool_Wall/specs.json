@@ -1,0 +1,48 @@
+{
+ "key": "pegboard",
+ "place": "wall",
+ "collision": 12,
+ "min": [
+  -0.6,
+  -0.049,
+  0.0
+ ],
+ "max": [
+  0.6,
+  0.0,
+  0.8
+ ],
+ "size": [
+  1.2,
+  0.05,
+  0.8
+ ],
+ "pixels": 65536,
+ "tris": [
+  607,
+  363,
+  95
+ ],
+ "verts": [
+  912,
+  642,
+  185
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 6,
+ "materials": [
+  {
+   "name": "Pegboard",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 31.9,
+ "ok": true
+}

@@ -1,0 +1,56 @@
+{
+ "key": "snowglobe",
+ "place": "table",
+ "collision": 62,
+ "min": [
+  -0.195,
+  -0.2,
+  0.0
+ ],
+ "max": [
+  0.195,
+  0.2,
+  0.508
+ ],
+ "size": [
+  0.39,
+  0.4,
+  0.51
+ ],
+ "pixels": 98304,
+ "tris": [
+  648,
+  388,
+  150
+ ],
+ "verts": [
+  778,
+  496,
+  168
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 49,
+ "materials": [
+  {
+   "name": "SnowGlobe",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "SnowGlobeGlass",
+   "lit": true,
+   "maps": [
+    "color",
+    "opacity"
+   ]
+  }
+ ],
+ "kb": 28.2,
+ "ok": true
+}

@@ -1,0 +1,27 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_2\S5_Street_Racing\CCR-012_Nitro_Energy_Six_Pack\m00_sixpack.model</Model>
+  <Material>
+    <Name>SixPack</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_2\S5_Street_Racing\CCR-012_Nitro_Energy_Six_Pack\t00_sixpack.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>SixPackHandle</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_2\S5_Street_Racing\CCR-012_Nitro_Energy_Six_Pack\t01_sixpack.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>4</drawmode>
+  </Material>
+  <Material>
+    <Name>SixPackSide</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_2\S5_Street_Racing\CCR-012_Nitro_Energy_Six_Pack\t02_sixpack.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

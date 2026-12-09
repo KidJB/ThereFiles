@@ -1,0 +1,48 @@
+{
+ "key": "floorjack",
+ "place": "floor",
+ "collision": 36,
+ "min": [
+  -0.52,
+  -0.216,
+  0.0
+ ],
+ "max": [
+  1.023,
+  0.216,
+  1.276
+ ],
+ "size": [
+  1.54,
+  0.43,
+  1.28
+ ],
+ "pixels": 65536,
+ "tris": [
+  894,
+  415,
+  220
+ ],
+ "verts": [
+  1163,
+  663,
+  372
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 20,
+ "materials": [
+  {
+   "name": "FloorJack",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 41.6,
+ "ok": true
+}

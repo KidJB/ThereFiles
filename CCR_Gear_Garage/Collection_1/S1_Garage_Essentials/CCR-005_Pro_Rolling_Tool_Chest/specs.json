@@ -1,0 +1,55 @@
+{
+ "key": "toolchest",
+ "place": "floor",
+ "collision": 48,
+ "min": [
+  -0.594,
+  -0.544,
+  0.0
+ ],
+ "max": [
+  0.679,
+  0.337,
+  1.742
+ ],
+ "size": [
+  1.27,
+  0.88,
+  1.74
+ ],
+ "pixels": 98304,
+ "tris": [
+  844,
+  270,
+  108
+ ],
+ "verts": [
+  1343,
+  477,
+  208
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 24,
+ "materials": [
+  {
+   "name": "ToolChest",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "ToolChestLid",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 37.8,
+ "ok": true
+}

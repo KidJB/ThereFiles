@@ -1,0 +1,104 @@
+{
+ "key": "diamond_tree",
+ "edition": "diamond",
+ "scale": 0.36,
+ "parts": {
+  "body": 96,
+  "trim": 494,
+  "name": 192,
+  "spark": 32
+ },
+ "min": [
+  -0.357,
+  -0.357,
+  -0.54
+ ],
+ "max": [
+  0.357,
+  0.357,
+  0.707
+ ],
+ "size": [
+  0.71,
+  0.71,
+  1.25
+ ],
+ "tris": [
+  814,
+  368,
+  169
+ ],
+ "verts": [
+  965,
+  443,
+  251
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 25,
+ "pictures": {
+  "t00_diamond.png": [
+   256,
+   128
+  ],
+  "t01_diamond.png": [
+   128,
+   128
+  ],
+  "t02_diamond.png": [
+   512,
+   128
+  ],
+  "t03_diamond.png": [
+   256,
+   32
+  ],
+  "t04_diamond.png": [
+   128,
+   64
+  ]
+ },
+ "pixels": 131072,
+ "kb": 40.2,
+ "animated": 3,
+ "materials": [
+  {
+   "name": "Body",
+   "lit": false,
+   "two_sided": false,
+   "maps": [
+    "color",
+    "lighting/detail"
+   ]
+  },
+  {
+   "name": "Trim",
+   "lit": false,
+   "two_sided": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "Name",
+   "lit": false,
+   "two_sided": false,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "Sparkle",
+   "lit": false,
+   "two_sided": true,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "problems": [],
+ "ok": true
+}

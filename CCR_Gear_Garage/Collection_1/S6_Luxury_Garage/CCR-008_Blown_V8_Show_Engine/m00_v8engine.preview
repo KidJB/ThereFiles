@@ -1,0 +1,19 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_1\S6_Luxury_Garage\CCR-008_Blown_V8_Show_Engine\m00_v8engine.model</Model>
+  <Material>
+    <Name>ShowV8</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_1\S6_Luxury_Garage\CCR-008_Blown_V8_Show_Engine\t00_v8engine.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>ShowV8Stand</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_1\S6_Luxury_Garage\CCR-008_Blown_V8_Show_Engine\t01_v8engine.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

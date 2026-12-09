@@ -1,0 +1,11 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_3\S4_Championship\CCR-026_Victory_Laurel_Wreath\m00_laurel.model</Model>
+  <Material>
+    <Name>Laurel</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_3\S4_Championship\CCR-026_Victory_Laurel_Wreath\t00_laurel.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

@@ -1,0 +1,77 @@
+{
+ "key": "founderscar",
+ "place": "floor",
+ "collision": 24,
+ "min": [
+  -0.69,
+  -0.37,
+  0.0
+ ],
+ "max": [
+  0.69,
+  0.35,
+  0.536
+ ],
+ "size": [
+  1.38,
+  0.72,
+  0.54
+ ],
+ "pixels": 90112,
+ "tris": [
+  742,
+  422,
+  220
+ ],
+ "verts": [
+  1054,
+  645,
+  348
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 12,
+ "materials": [
+  {
+   "name": "FoundersCar",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "FoundersBase",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "FoundersWing",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "FoundersGlow",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "FoundersGlass",
+   "lit": true,
+   "maps": [
+    "color",
+    "opacity"
+   ]
+  }
+ ],
+ "kb": 38.3,
+ "ok": true
+}

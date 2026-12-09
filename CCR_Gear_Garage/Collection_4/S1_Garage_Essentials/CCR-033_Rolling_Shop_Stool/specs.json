@@ -1,0 +1,48 @@
+{
+ "key": "shopstool",
+ "place": "floor",
+ "collision": 40,
+ "min": [
+  -0.238,
+  -0.273,
+  0.0
+ ],
+ "max": [
+  0.285,
+  0.273,
+  0.542
+ ],
+ "size": [
+  0.52,
+  0.55,
+  0.54
+ ],
+ "pixels": 32768,
+ "tris": [
+  814,
+  450,
+  206
+ ],
+ "verts": [
+  1098,
+  661,
+  380
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 16,
+ "materials": [
+  {
+   "name": "ShopStool",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 40.4,
+ "ok": true
+}

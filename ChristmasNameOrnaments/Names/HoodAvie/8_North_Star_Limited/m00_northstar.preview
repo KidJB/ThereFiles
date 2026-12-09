@@ -1,0 +1,53 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\ChristmasNameOrnaments\Names\HoodAvie\8_North_Star_Limited\m00_northstar.model</Model>
+  <Material>
+    <Name>Body</Name>
+    <colormap>\blender_mcp\There FIles\ChristmasNameOrnaments\Names\HoodAvie\8_North_Star_Limited\t00_northstar.png</colormap>
+    <detailmap>\blender_mcp\There FIles\ChristmasNameOrnaments\Names\HoodAvie\8_North_Star_Limited\t04_northstar.png</detailmap>
+    <lit>0</lit>
+    <twosided>0</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+    <animtype>3</animtype>
+    <animloop>0</animloop>
+    <numstrips>4</numstrips>
+    <numframes>4</numframes>
+    <animspeed>1.600</animspeed>
+  </Material>
+  <Material>
+    <Name>Trim</Name>
+    <colormap>\blender_mcp\There FIles\ChristmasNameOrnaments\Names\HoodAvie\8_North_Star_Limited\t01_northstar.png</colormap>
+    <lit>0</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>Name</Name>
+    <colormap>\blender_mcp\There FIles\ChristmasNameOrnaments\Names\HoodAvie\8_North_Star_Limited\t02_northstar.png</colormap>
+    <lit>0</lit>
+    <twosided>0</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>2</drawmode>
+    <animtype>1</animtype>
+    <animloop>1</animloop>
+    <numstrips>0</numstrips>
+    <numframes>0</numframes>
+    <animspeed>2.500</animspeed>
+    <animarg>90.000</animarg>
+    <animarg2>0.000</animarg2>
+  </Material>
+  <Material>
+    <Name>Sparkle</Name>
+    <colormap>\blender_mcp\There FIles\ChristmasNameOrnaments\Names\HoodAvie\8_North_Star_Limited\t03_northstar.png</colormap>
+    <lit>0</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>5</drawmode>
+    <animtype>3</animtype>
+    <animloop>0</animloop>
+    <numstrips>1</numstrips>
+    <numframes>8</numframes>
+    <animspeed>7.000</animspeed>
+  </Material>
+</Preview>

@@ -1,0 +1,27 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collections\S2_Professional_Racer\CCR-006_Race_Helmet_Display\m00_racehelmet.model</Model>
+  <Material>
+    <Name>RaceHelmet</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collections\S2_Professional_Racer\CCR-006_Race_Helmet_Display\t00_racehelmet.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>RaceHelmetVisor</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collections\S2_Professional_Racer\CCR-006_Race_Helmet_Display\t01_racehelmet.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>RaceHelmetGlow</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collections\S2_Professional_Racer\CCR-006_Race_Helmet_Display\t02_racehelmet.png</colormap>
+    <lit>0</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

@@ -1,0 +1,20 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_2\S7_CCR_Limited_Edition\CCR-020_Winter_Rally_Snow_Globe\m00_snowglobe.model</Model>
+  <Material>
+    <Name>SnowGlobe</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_2\S7_CCR_Limited_Edition\CCR-020_Winter_Rally_Snow_Globe\t00_snowglobe.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>SnowGlobeGlass</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_2\S7_CCR_Limited_Edition\CCR-020_Winter_Rally_Snow_Globe\t01_snowglobe.jpg</colormap>
+    <opacitymap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_2\S7_CCR_Limited_Edition\CCR-020_Winter_Rally_Snow_Globe\t01_snowglobe_opacity.jpg</opacitymap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

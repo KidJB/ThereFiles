@@ -1,0 +1,27 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_3\S7_CCR_Limited_Edition\CCR-030_Holiday_Tire_Wreath\m00_tirewreath.model</Model>
+  <Material>
+    <Name>TireWreath</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_3\S7_CCR_Limited_Edition\CCR-030_Holiday_Tire_Wreath\t00_tirewreath.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>WreathPine</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_3\S7_CCR_Limited_Edition\CCR-030_Holiday_Tire_Wreath\t01_tirewreath.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>4</drawmode>
+  </Material>
+  <Material>
+    <Name>WreathLights</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_3\S7_CCR_Limited_Edition\CCR-030_Holiday_Tire_Wreath\t02_tirewreath.png</colormap>
+    <lit>0</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>5</drawmode>
+  </Material>
+</Preview>

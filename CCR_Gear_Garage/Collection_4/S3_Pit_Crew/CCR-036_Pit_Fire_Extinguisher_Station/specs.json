@@ -1,0 +1,48 @@
+{
+ "key": "extinguisher",
+ "place": "wall",
+ "collision": 24,
+ "min": [
+  -0.19,
+  -0.185,
+  0.0
+ ],
+ "max": [
+  0.19,
+  0.0,
+  0.88
+ ],
+ "size": [
+  0.38,
+  0.19,
+  0.88
+ ],
+ "pixels": 65536,
+ "tris": [
+  394,
+  291,
+  100
+ ],
+ "verts": [
+  480,
+  393,
+  160
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 12,
+ "materials": [
+  {
+   "name": "PitExtinguisher",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 19.8,
+ "ok": true
+}

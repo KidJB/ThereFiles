@@ -1,0 +1,19 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_2\S2_Professional_Racer\CCR-015_Formula_Steering_Wheel\m00_racewheel.model</Model>
+  <Material>
+    <Name>RaceWheel</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_2\S2_Professional_Racer\CCR-015_Formula_Steering_Wheel\t00_racewheel.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>RaceWheelGlow</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_2\S2_Professional_Racer\CCR-015_Formula_Steering_Wheel\t01_racewheel.png</colormap>
+    <lit>0</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

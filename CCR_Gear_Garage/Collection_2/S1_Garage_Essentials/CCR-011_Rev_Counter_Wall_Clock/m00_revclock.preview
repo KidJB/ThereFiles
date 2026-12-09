@@ -1,0 +1,11 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_2\S1_Garage_Essentials\CCR-011_Rev_Counter_Wall_Clock\m00_revclock.model</Model>
+  <Material>
+    <Name>RevClock</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_2\S1_Garage_Essentials\CCR-011_Rev_Counter_Wall_Clock\t00_revclock.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

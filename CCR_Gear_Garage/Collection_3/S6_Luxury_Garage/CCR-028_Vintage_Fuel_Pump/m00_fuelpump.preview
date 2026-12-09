@@ -1,0 +1,19 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_3\S6_Luxury_Garage\CCR-028_Vintage_Fuel_Pump\m00_fuelpump.model</Model>
+  <Material>
+    <Name>FuelPump</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_3\S6_Luxury_Garage\CCR-028_Vintage_Fuel_Pump\t00_fuelpump.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>PumpGlow</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_3\S6_Luxury_Garage\CCR-028_Vintage_Fuel_Pump\t01_fuelpump.png</colormap>
+    <lit>0</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

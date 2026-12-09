@@ -1,0 +1,55 @@
+{
+ "key": "racewheel",
+ "place": "table",
+ "collision": 36,
+ "min": [
+  -0.192,
+  -0.116,
+  0.0
+ ],
+ "max": [
+  0.192,
+  0.11,
+  0.439
+ ],
+ "size": [
+  0.38,
+  0.23,
+  0.44
+ ],
+ "pixels": 73728,
+ "tris": [
+  605,
+  378,
+  126
+ ],
+ "verts": [
+  823,
+  612,
+  204
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 18,
+ "materials": [
+  {
+   "name": "RaceWheel",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "RaceWheelGlow",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 30.9,
+ "ok": true
+}

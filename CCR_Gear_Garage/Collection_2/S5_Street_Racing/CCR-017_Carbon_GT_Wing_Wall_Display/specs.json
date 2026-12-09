@@ -1,0 +1,62 @@
+{
+ "key": "gtwing",
+ "place": "wall",
+ "collision": 40,
+ "min": [
+  -0.88,
+  -0.477,
+  0.0
+ ],
+ "max": [
+  0.88,
+  0.0,
+  0.821
+ ],
+ "size": [
+  1.76,
+  0.48,
+  0.82
+ ],
+ "pixels": 90112,
+ "tris": [
+  442,
+  190,
+  76
+ ],
+ "verts": [
+  733,
+  330,
+  148
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 19,
+ "materials": [
+  {
+   "name": "GTWing",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "GTWingPlates",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "GTWingHalo",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 22.7,
+ "ok": true
+}

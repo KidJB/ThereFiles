@@ -1,0 +1,19 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_3\S5_Street_Racing\CCR-027_Drag_Start_Light_Tree\m00_lighttree.model</Model>
+  <Material>
+    <Name>LightTree</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_3\S5_Street_Racing\CCR-027_Drag_Start_Light_Tree\t00_lighttree.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>TreeGlow</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_3\S5_Street_Racing\CCR-027_Drag_Start_Light_Tree\t01_lighttree.png</colormap>
+    <lit>0</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

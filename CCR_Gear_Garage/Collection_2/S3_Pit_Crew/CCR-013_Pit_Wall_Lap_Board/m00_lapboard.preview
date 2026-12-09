@@ -1,0 +1,19 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_2\S3_Pit_Crew\CCR-013_Pit_Wall_Lap_Board\m00_lapboard.model</Model>
+  <Material>
+    <Name>LapBoard</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_2\S3_Pit_Crew\CCR-013_Pit_Wall_Lap_Board\t00_lapboard.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>LapBoardBase</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_2\S3_Pit_Crew\CCR-013_Pit_Wall_Lap_Board\t01_lapboard.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

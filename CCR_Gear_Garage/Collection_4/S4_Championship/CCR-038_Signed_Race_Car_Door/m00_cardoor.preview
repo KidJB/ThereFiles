@@ -1,0 +1,19 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_4\S4_Championship\CCR-038_Signed_Race_Car_Door\m00_cardoor.model</Model>
+  <Material>
+    <Name>RaceDoor</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_4\S4_Championship\CCR-038_Signed_Race_Car_Door\t00_cardoor.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>RaceDoorNet</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_4\S4_Championship\CCR-038_Signed_Race_Car_Door\t01_cardoor.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>4</drawmode>
+  </Material>
+</Preview>

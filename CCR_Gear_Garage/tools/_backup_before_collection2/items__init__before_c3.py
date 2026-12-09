@@ -1,0 +1,57 @@
+"""The collection's register: one row per item. The model and textures of an item are in items/<key>.py."""
+import os
+
+SERIES = {1: "Garage Essentials", 2: "Professional Racer", 3: "Pit Crew", 4: "Championship", 5: "Street Racing", 6: "Luxury Garage", 7: "CCR Limited Edition"}
+RARITY = ["Common", "Uncommon", "Rare", "Epic", "Legendary", "Limited Edition"]
+
+# key, number, folder name, series, rarity, category
+ITEMS = [
+    # Collection 1 (Collection_1/)
+    ("fuelcan", 1, "Race_Fuel_Can", 1, "Common", "Garage"),
+    ("oildrum", 2, "Shop_Oil_Drum", 1, "Common", "Garage"),
+    ("slickstack", 3, "Race_Slick_Stack", 3, "Uncommon", "Vehicle"),
+    ("floorjack", 4, "Low_Rider_Floor_Jack", 3, "Uncommon", "Garage"),
+    ("toolchest", 5, "Pro_Rolling_Tool_Chest", 1, "Rare", "Garage"),
+    ("racehelmet", 6, "Race_Helmet_Display", 2, "Rare", "Racing Equipment"),
+    ("neonsign", 7, "Midnight_Garage_Neon_Sign", 5, "Epic", "Garage"),
+    ("v8engine", 8, "Blown_V8_Show_Engine", 6, "Epic", "Vehicle"),
+    ("championcup", 9, "Grand_Champion_Cup", 4, "Legendary", "Trophies & Achievements"),
+    ("founderscar", 10, "Founders_Race_Car_Display", 7, "Limited Edition", "Vehicle"),
+    # Collection 2 (Collection_2/)
+    ("revclock", 11, "Rev_Counter_Wall_Clock", 1, "Common", "Garage"),
+    ("sixpack", 12, "Nitro_Energy_Six_Pack", 5, "Common", "Racer Lifestyle"),
+    ("lapboard", 13, "Pit_Wall_Lap_Board", 3, "Uncommon", "Pit Crew Equipment"),
+    ("bobblehead", 14, "Racer_Bobblehead", 2, "Uncommon", "Fun & Unusual"),
+    ("racewheel", 15, "Formula_Steering_Wheel", 2, "Rare", "Vehicle"),
+    ("podium", 16, "Podium_Medal_Display", 4, "Rare", "Trophies & Achievements"),
+    ("gtwing", 17, "Carbon_GT_Wing_Wall_Display", 5, "Epic", "Vehicle"),
+    ("arcade", 18, "Turbo_Racer_Arcade_Cabinet", 6, "Epic", "Fun & Unusual"),
+    ("turbo", 19, "Molten_Turbo_Showpiece", 6, "Legendary", "Vehicle"),
+    ("snowglobe", 20, "Winter_Rally_Snow_Globe", 7, "Limited Edition", "Fun & Unusual"),
+]
+BY = {r[0]: r for r in ITEMS}
+COLLECTIONS = {1: "Collection_1", 2: "Collection_2"}                     # top folder of each release of ten
+
+
+def item_id(key):
+    return f"CCR-{BY[key][1]:03d}"
+
+
+def collection(key):
+    """Items come out ten at a time: 1-10 are Collection 1, 11-20 Collection 2, and so on."""
+    return (BY[key][1] - 1) // 10 + 1
+
+
+def folder(setdir, key):
+    """Everything There needs for one item sits together, because the .preview file and the Submit panel look for the textures beside the model."""
+    _, n, name, s, _, _ = BY[key]
+    return os.path.join(setdir, COLLECTIONS[collection(key)], f"S{s}_{SERIES[s].replace(' ', '_')}", f"{item_id(key)}_{name}")
+
+
+def pick(s):
+    """all, c1 / c2 (one collection), or keys separated by commas."""
+    if s == "all":
+        return [r[0] for r in ITEMS]
+    if s[:1] == "c" and s[1:].isdigit():
+        return [r[0] for r in ITEMS if collection(r[0]) == int(s[1:])]
+    return [k for k in s.split(",") if k in BY]

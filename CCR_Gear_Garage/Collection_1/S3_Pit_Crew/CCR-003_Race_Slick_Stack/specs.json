@@ -1,0 +1,55 @@
+{
+ "key": "slickstack",
+ "place": "floor",
+ "collision": 40,
+ "min": [
+  -0.418,
+  -0.661,
+  0.0
+ ],
+ "max": [
+  0.454,
+  0.534,
+  0.92
+ ],
+ "size": [
+  0.87,
+  1.2,
+  0.92
+ ],
+ "pixels": 81920,
+ "tris": [
+  878,
+  450,
+  108
+ ],
+ "verts": [
+  768,
+  403,
+  129
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 16,
+ "materials": [
+  {
+   "name": "SlickStack",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "SlickSpokes",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 27.2,
+ "ok": true
+}
