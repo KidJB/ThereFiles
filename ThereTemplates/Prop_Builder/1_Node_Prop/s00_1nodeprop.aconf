@@ -1,0 +1,33 @@
+Require( "animob/animob.ts" )
+
+return AnimobAconf({
+  version = 1,
+  default = "prop/prop.aconf",
+  object = {
+    productName = "Test Prop",
+    appearance = {
+      modelName = "5nodeprop.model",
+      modelSettings = {
+        [ "Hula" ] = {
+          colormap = "cm/t565cm_hulagirl.jpg",
+          lit = 1,
+          twosided = 0,
+        },
+      },
+    },
+  },
+  appKeys = {
+    nodeDefs = {
+      node00 = {
+        modelJoint = "node00",
+        controlPoint = "Head",
+      },
+    },
+  },
+  carriable = {
+    icon = "ico_block.png",
+    poseAdvice = "normal",
+    emotionSuffix = "",
+    controlPoint = "MasterRoot",
+  },
+})
