@@ -1,8 +1,8 @@
 <Preview>
-  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_4\S4_Championship\CCR-032_Cross_Country_Racers_Ceremony_Trophy\m00_xcrceremony.model</Model>
+  <Model>E:\blender_mcp\There FIles\3d\CCR_Gear_Garage\Collection_4\S4_Championship\CCR-032_Cross_Country_Racers_Ceremony_Trophy\m00_xcrceremony.model</Model>
   <Material>
     <Name>XCRCeremony</Name>
-    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_4\S4_Championship\CCR-032_Cross_Country_Racers_Ceremony_Trophy\t00_xcrceremony.png</colormap>
+    <colormap>\blender_mcp\There FIles\3d\CCR_Gear_Garage\Collection_4\S4_Championship\CCR-032_Cross_Country_Racers_Ceremony_Trophy\t00_xcrceremony.png</colormap>
     <lit>1</lit>
     <twosided>1</twosided>
     <lightmap>0</lightmap>
@@ -10,7 +10,7 @@
   </Material>
   <Material>
     <Name>XCRCeremonyFire</Name>
-    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_4\S4_Championship\CCR-032_Cross_Country_Racers_Ceremony_Trophy\t01_xcrceremony.png</colormap>
+    <colormap>\blender_mcp\There FIles\3d\CCR_Gear_Garage\Collection_4\S4_Championship\CCR-032_Cross_Country_Racers_Ceremony_Trophy\t01_xcrceremony.png</colormap>
     <lit>0</lit>
     <twosided>1</twosided>
     <lightmap>0</lightmap>
@@ -18,10 +18,10 @@
   </Material>
   <Material>
     <Name>XCRCeremonyEmblem</Name>
-    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_4\S4_Championship\CCR-032_Cross_Country_Racers_Ceremony_Trophy\t02_xcrceremony.png</colormap>
+    <colormap>\blender_mcp\There FIles\3d\CCR_Gear_Garage\Collection_4\S4_Championship\CCR-032_Cross_Country_Racers_Ceremony_Trophy\t02_xcrceremony.png</colormap>
     <lit>1</lit>
     <twosided>1</twosided>
     <lightmap>0</lightmap>
-    <drawmode>4</drawmode>
+    <drawmode>0</drawmode>
   </Material>
 </Preview>

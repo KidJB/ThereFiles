@@ -4,3 +4,6 @@ Cross Country Racers trophy (Collection 4, CCR-031). Every other item uses the C
 ccr_flame_logo.png                    the small CCR logo as supplied (128 x 64)
 cross_country_racers_wordmark.webp    the wordmark as supplied (2000 x 172); .png is the same picture converted
 ccr_flame_logo_from_wordmark.png      a sharper CCR made from the C of CROSS, the C of COUNTRY and the R of RACERS
+ccr_flame_logo_clean.png              the same letters on one smooth brown back, without the scraps the cutting left (not used on an item now)
+ccr_flame_logo_flat.png               only the letters, flat, with a white edge and no brown: used on the giant trophy CCR-032
+                                      (both made by tools/gxcrlogo.py; the _outline.json files hold the shapes)
