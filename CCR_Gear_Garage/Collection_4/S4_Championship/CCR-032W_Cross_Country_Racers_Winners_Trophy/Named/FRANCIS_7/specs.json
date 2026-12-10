@@ -1,0 +1,69 @@
+{
+ "key": "xcrwinner",
+ "place": "floor",
+ "collision": 24,
+ "min": [
+  -0.541,
+  -0.332,
+  0.0
+ ],
+ "max": [
+  0.54,
+  0.332,
+  1.599
+ ],
+ "size": [
+  1.08,
+  0.66,
+  1.6
+ ],
+ "pixels": 94208,
+ "tris": [
+  868,
+  444,
+  221
+ ],
+ "verts": [
+  948,
+  548,
+  305
+ ],
+ "lod_m": [
+  75.0,
+  200.0,
+  700.0
+ ],
+ "col_polys": 12,
+ "materials": [
+  {
+   "name": "XCRWinner",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "XCRWinnerPlaque",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "XCRWinnerFire",
+   "lit": false,
+   "maps": [
+    "color"
+   ]
+  },
+  {
+   "name": "XCRWinnerEmblem",
+   "lit": true,
+   "maps": [
+    "color"
+   ]
+  }
+ ],
+ "kb": 34.6,
+ "ok": true
+}

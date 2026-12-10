@@ -1,0 +1,35 @@
+<Preview>
+  <Model>E:\blender_mcp\There FIles\CCR_Gear_Garage\Collection_4\S4_Championship\CCR-032W_Cross_Country_Racers_Winners_Trophy\Named\MUSICMOM\m00_xcrwinner.model</Model>
+  <Material>
+    <Name>XCRWinner</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_4\S4_Championship\CCR-032W_Cross_Country_Racers_Winners_Trophy\Named\MUSICMOM\t00_xcrwinner.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>XCRWinnerPlaque</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_4\S4_Championship\CCR-032W_Cross_Country_Racers_Winners_Trophy\Named\MUSICMOM\t01_xcrwinner.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>XCRWinnerFire</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_4\S4_Championship\CCR-032W_Cross_Country_Racers_Winners_Trophy\Named\MUSICMOM\t02_xcrwinner.png</colormap>
+    <lit>0</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+  <Material>
+    <Name>XCRWinnerEmblem</Name>
+    <colormap>\blender_mcp\There FIles\CCR_Gear_Garage\Collection_4\S4_Championship\CCR-032W_Cross_Country_Racers_Winners_Trophy\Named\MUSICMOM\t03_xcrwinner.png</colormap>
+    <lit>1</lit>
+    <twosided>1</twosided>
+    <lightmap>0</lightmap>
+    <drawmode>0</drawmode>
+  </Material>
+</Preview>

@@ -30,7 +30,7 @@ def fitfont(t, w, n, v="Bold"):
 
 
 XCR = os.path.join(SET, "CCR_Branding", "Cross_Country_Racers")
-CORNER = {"xcrtrophy": (LOGO, "ccr_wordmark"), "xcrceremony": (LOGO, "ccr_wordmark")}   # the Cross Country Racers trophies say only CCR in the corner, not CCR Gear Garage
+CORNER = {"xcrtrophy": (LOGO, "ccr_wordmark"), "xcrceremony": (LOGO, "ccr_wordmark"), "xcrwinner": (LOGO, "ccr_wordmark")}   # the Cross Country Racers trophies say only CCR in the corner, not CCR Gear Garage
 
 
 def corner(key):
@@ -47,7 +47,7 @@ def slash(d, x, y, w, h, col, k=.35): d.polygon([(x + h * k, y), (x + w, y), (x 
 def catalog(key):
     """Catalog image: big and simple, because it is shown 190 pixels wide."""
     _, n, _, s, rar, _ = items.BY[key]; im = Image.open(os.path.join(RAW, key + "_hero.png")).convert("RGB"); W, H = im.size; g = Image.new("L", (1, H), 0); [g.putpixel((0, y), int(235 * max(0, min(1, (y - H * .70) / (H * .16))))) for y in range(H)]; im.paste(Image.new("RGB", (W, H), INK), (0, 0), g.resize((W, H))); d = ImageDraw.Draw(im)
-    d.rectangle([0, H - 26, W, H], fill=RAR[rar]); t = title(key).upper(); f = fitfont(t, W - 90, 150, "Bold SemiCondensed"); d.text((W / 2, H - 128), t, font=f, fill=PAPER, anchor="mm"); logo(im, corner(key)[1], 36, 34, w=350, folder=corner(key)[0])
+    d.rectangle([0, H - 26, W, H], fill=RAR[rar]); t = (items.plaque_name() or title(key)).upper(); f = fitfont(t, W - 90, 150, "Bold SemiCondensed"); d.text((W / 2, H - 128), t, font=f, fill=PAPER, anchor="mm"); logo(im, corner(key)[1], 36, 34, w=350, folder=corner(key)[0])   # an engraved copy shows the winner's name as its title
     folder = items.folder(SET, key); im.resize((760, 540), Image.LANCZOS).save(os.path.join(folder, f"c00_{key}_large.png"), optimize=True); im.resize((190, 135), Image.LANCZOS).filter(ImageFilter.UnsharpMask(.6, 60, 1)).save(os.path.join(folder, f"c00_{key}.jpg"), quality=95, subsampling=0)
 
 

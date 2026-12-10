@@ -42,6 +42,7 @@ ITEMS = [
     # Collection 4 (Collection_4/): the one-off Cross Country Racers trophy and its big ceremony version first, then ten Gear Garage pieces
     ("xcrtrophy", 31, "Cross_Country_Racers_Trophy", 4, "Limited Edition", "Trophies & Achievements"),
     ("xcrceremony", 32, "Cross_Country_Racers_Ceremony_Trophy", 4, "Limited Edition", "Trophies & Achievements"),
+    ("xcrwinner", 32, "Cross_Country_Racers_Winners_Trophy", 4, "Limited Edition", "Trophies & Achievements"),   # the individual (per-winner) size of CCR-032: CCR-032W
     ("shopstool", 33, "Rolling_Shop_Stool", 1, "Common", "Garage"),
     ("pitcooler", 34, "Pit_Lane_Cooler", 3, "Common", "Pit Crew Equipment"),
     ("compressor", 35, "Garage_Air_Compressor", 1, "Uncommon", "Garage"),
@@ -111,11 +112,14 @@ ITEMS = [
 BY = {r[0]: r for r in ITEMS}
 COLLECTIONS = {n: f"Collection_{n}" for n in range(1, 10)}
 STARTS = [1, 11, 21, 31, 43, 53, 63, 73, 83]                                                 # first number of each collection (Collection 4 has the two trophies on top of its ten)
-NAMEABLE = {"xcrtrophy", "xcrceremony"}                                                       # items with a name engraved per copy (run.py --name)                     # top folder of each release of ten
+NAMEABLE = {"xcrtrophy", "xcrceremony", "xcrwinner"}                                                       # items with a name engraved per copy (run.py --name)                     # top folder of each release of ten
+
+
+IDS = {"xcrwinner": "CCR-032W"}                                                              # shares number 32 with the ceremony trophy it comes from
 
 
 def item_id(key):
-    return f"CCR-{BY[key][1]:03d}"
+    return IDS.get(key) or f"CCR-{BY[key][1]:03d}"
 
 
 def collection(key):
